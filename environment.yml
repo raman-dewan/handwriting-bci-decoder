@@ -1,0 +1,20 @@
+name: hwbci
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - pillow
+  - pyyaml
+  - pytest
+  - ruff
+  - pre-commit
+  - pip
+  - pip:
+      # PyPI torch ships CUDA wheels that run on any recent NVIDIA driver.
+      # CPU-only machine: add  --extra-index-url https://download.pytorch.org/whl/cpu
+      - torch
+      - -e .
