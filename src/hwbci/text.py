@@ -61,3 +61,23 @@ def error_rates(refs: list[str], hyps: list[str]) -> dict[str, float]:
         w_err += edit_distance(rw, hw)
         w_len += len(rw)
     return {"cer": 100.0 * c_err / max(c_len, 1), "wer": 100.0 * w_err / max(w_len, 1)}
+
+
+def bootstrap_ci(
+    refs: list[str], hyps: list[str], n: int = 1000, seed: int = 0, metric: str = "cer"
+) -> tuple[float, float]:
+    """95% bootstrap interval of corpus CER/WER, resampling whole sentences."""
+    import numpy as np
+
+    rng = np.random.default_rng(seed)
+    per = []
+    for r, h in zip(refs, hyps, strict=True):
+        r, h = normalize_for_scoring(r), normalize_for_scoring(h)
+        if metric == "cer":
+            per.append((edit_distance(r, h), len(r)))
+        else:
+            per.append((edit_distance(r.split(), h.split()), len(r.split())))
+    a = np.array(per, dtype=float)
+    idx = rng.integers(0, len(a), (n, len(a)))
+    vals = 100 * a[idx, 0].sum(1) / np.maximum(a[idx, 1].sum(1), 1)
+    return float(np.percentile(vals, 2.5)), float(np.percentile(vals, 97.5))

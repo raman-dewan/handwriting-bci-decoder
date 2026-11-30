@@ -36,3 +36,13 @@ def test_error_rates_are_corpus_level():
 def test_periods_ignored_in_scoring():
     assert normalize_for_scoring("a>b~") == "a b"
     assert error_rates(["a>b~"], ["a>b"])["cer"] == 0.0
+
+
+def test_bootstrap_ci_brackets_point_estimate_and_is_degenerate_for_perfect():
+    from hwbci.text import bootstrap_ci
+
+    refs = ["abcd", "efgh", "ijkl", "mnop"]
+    hyps = ["abcd", "efgx", "ijkl", "mnop"]
+    lo, hi = bootstrap_ci(refs, hyps, n=500)
+    assert lo <= error_rates(refs, hyps)["cer"] <= hi
+    assert bootstrap_ci(refs, refs, n=100) == (0.0, 0.0)

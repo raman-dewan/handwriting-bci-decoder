@@ -11,3 +11,7 @@ __pycache__/
 *.pt
 *.arpa
 *.tar.gz
+
+# tuning runs (selected on validation only; their summaries also hold test numbers)
+/results/runs/tune_*/
+/results/runs/diag_*/

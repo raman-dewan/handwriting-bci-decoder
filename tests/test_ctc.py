@@ -27,3 +27,4 @@ def test_ctc_loss_known_answer():
         lp, torch.tensor([encode("a")]), torch.tensor([1]), torch.tensor([1])
     )
     assert float(loss) == np.float32(np.log(N_CLASSES))
+

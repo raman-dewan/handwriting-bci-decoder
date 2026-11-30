@@ -21,3 +21,4 @@ def collapse(ids: list[int]) -> list[int]:
 def greedy_decode(log_probs: np.ndarray) -> str:
     """Best-path decoding of a (T, C) array of log-probabilities."""
     return decode(collapse(log_probs.argmax(-1).tolist()))
+

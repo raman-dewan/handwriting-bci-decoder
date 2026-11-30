@@ -4,12 +4,13 @@ import numpy as np
 import torch
 
 from hwbci.model import CTCDecoder
+from hwbci.normalize import bin_counts
 from hwbci.synthetic import make_trials
-from hwbci.training import TrainConfig, bin_trial, evaluate, train
+from hwbci.training import TrainConfig, evaluate, train
 
 
 def _arrays(trials, bin_size):
-    return [bin_trial(t.x, bin_size) for t in trials]
+    return [bin_counts(t.x, bin_size) for t in trials]
 
 
 def test_model_shapes():
@@ -58,3 +59,26 @@ def test_augment_is_seeded_and_shape_preserving():
     b = augment(x, 0.5, 0.5, 0.1, g2)
     assert a.shape == x.shape and torch.equal(a, b) and not torch.equal(a, x)
     np.testing.assert_array_equal(augment(x, 0, 0, 0, g1).numpy(), x.numpy())
+
+
+def test_prepare_modes_and_session_shift():
+    from hwbci.normalize import fit_global, prepare
+    from hwbci.types import Trial
+
+    rng = np.random.default_rng(0)
+    # two sessions, second has 3x the firing rate (a gain "drift")
+    tr = [
+        Trial(rng.poisson(1.0 * (1 + 2 * (i % 2)), (40, 5)).astype(np.uint8), "a", i % 2, 0)
+        for i in range(20)
+    ]
+    g = fit_global(tr)
+    glob = prepare(tr, "global", g, 2)
+    sess = prepare(tr, "session", g, 2)
+    assert glob[0].shape == (20, 5) and glob[0].dtype == np.float16
+    m_glob = np.mean(
+        [a.astype(float).mean() for a, t in zip(glob, tr, strict=True) if t.session == 1]
+    )
+    m_sess = np.mean(
+        [a.astype(float).mean() for a, t in zip(sess, tr, strict=True) if t.session == 1]
+    )
+    assert m_glob > 0.5 and abs(m_sess) < 1e-2  # per-session normalisation removes the shift
