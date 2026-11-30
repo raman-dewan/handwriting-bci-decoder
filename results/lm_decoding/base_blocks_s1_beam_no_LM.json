@@ -1,0 +1,914 @@
+[
+ {
+  "ref": "the>quick>brown>fox>jumps>over>the>lazy>dog",
+  "hyp": "the>quick>broun>fos>g>aps>ouen>the>la>y>>ohoog~m"
+ },
+ {
+  "ref": "imagine>all>the>people>living>life>in>peace",
+  "hyp": ">magine>all>the>peonle>viving>kfo>im>peace"
+ },
+ {
+  "ref": "ask>not>what>your>country>can>do>for>you",
+  "hyp": "ask>not>what>your>coumtry>can>doyfor>you"
+ },
+ {
+  "ref": "i>heard>my>friend>is>going>into>town>today",
+  "hyp": "i>heavd>myrfiifreiend>is>going>into>town>today"
+ },
+ {
+  "ref": "you>must>be>the>change>you>wish>to>see>in>the>world",
+  "hyp": "vm>yp>kou>must>be>the>change>you>wish>to>see>in>thewonld~"
+ },
+ {
+  "ref": "when>the>sunlight>strikes>raindrops>in>the>air",
+  "hyp": "when>the>sunlghe>strikes>raindrops>in>the>ain"
+ },
+ {
+  "ref": "i>like>when>you>sit>with>me>and>read>the>paper",
+  "hyp": "f'>like>wher>you>sit>with>me>and>reerd>the>porper"
+ },
+ {
+  "ref": "i'm>waiting>for>you>to>settle>down~",
+  "hyp": "li'm>waitiing>for>you>to>settle>down~"
+ },
+ {
+  "ref": "we>were>marked>for>extermination,>like>so>many>rats~",
+  "hyp": "u>yorere>marked>for>extormination,>lwile>so>many>rats~"
+ },
+ {
+  "ref": "well>they've>got>no>choice~",
+  "hyp": "well>thev've>got>mo>ahoice"
+ },
+ {
+  "ref": "his>pot>was>in>his>hand>still,>it>preceded>him>like>the>torch>of>justice~",
+  "hyp": "his>pot>was>in>his>hand>still,>il>proeoeded>lr'm>lil>e>the>tonoh>of>jostice~"
+ },
+ {
+  "ref": "because>he>had>slowed,>the>man>behind>struck>him>a>blow~",
+  "hyp": "lypeaa>ase>he>had>slowed,>the>man>benind>struck>hm>>ilouimx"
+ },
+ {
+  "ref": "and>recent>events>hadn't>helped>much,>either~",
+  "hyp": "iand>recent>events>hadn't>helped>much,>either~"
+ },
+ {
+  "ref": "had>a>final>draft>been>posted?",
+  "hyp": "had>a>final>drouft>peou>posted>i"
+ },
+ {
+  "ref": "that>hurt,>especially>after>all>they>had>been>through>together~",
+  "hyp": "that>hurt,>espeaially>after>all>they>had>boen>thoough>together>"
+ },
+ {
+  "ref": "it's>quite>a>wide>brief,>actually~",
+  "hyp": "it's>auite>a>wide>breief,>actuallly~?"
+ },
+ {
+  "ref": "a>vast>mirror>still>covered>the>whole>of>one>wall~",
+  "hyp": "a>vast>miinron>still>covered>the>who>e>of>one>wall~>"
+ },
+ {
+  "ref": "otherwise>you>end>up>with>some>very>very>strange>results~",
+  "hyp": "otheruwise>uou>end>op>with>some>rery>very>stronge>results~"
+ },
+ {
+  "ref": "philip>put>his>finger>to>his>lips~",
+  "hyp": "philip>put>his>finger>to>his>lkpsu"
+ },
+ {
+  "ref": "the>magician>woke>up>with>a>yell>of>pain~",
+  "hyp": "the>magoicicn>woke>up>with>a>yelt>of>panin~"
+ },
+ {
+  "ref": "adrian>who's>responsible>for>resettlement>is>here>if>members>have>any>questions~",
+  "hyp": "adnian>who's>responsible>for>resellslement>is>here>f>memibers>have>am>doest>ons~>"
+ },
+ {
+  "ref": "yes,>we've>been>expecting>you~",
+  "hyp": "kyes,>we've>boen>e>peoting>youu"
+ },
+ {
+  "ref": "a>firm>therefore>becomes>a>farm~",
+  "hyp": "a>fyirm>therefore>beoumes>a>farm"
+ },
+ {
+  "ref": "i>got>next>to>nothing>from>her,>sir~",
+  "hyp": ">i>agot>neyt>to>nothing>frrom>ai>nheim"
+ },
+ {
+  "ref": "i>mean>you're>lucky>to>get>that>one>mate,>i>mean>you>must>have>been,>caught>him>on>a>real>good>day~",
+  "hyp": "i>mean>you're>loky>to>qet>that>ond>mmato,>fimean>wou>miust>hovebeen,>caught>lhim>ov>a>rerol>good>toob~>"
+ },
+ {
+  "ref": "the>quick>brown>fox>jumps>over>the>lazy>dog",
+  "hyp": "the>auick>brown>foy>jumps>ouer>the>laf>>dog"
+ },
+ {
+  "ref": "imagine>all>the>people>living>life>in>peace",
+  "hyp": "imagine>all>the>poople>living>life>in>peace"
+ },
+ {
+  "ref": "ask>not>what>your>country>can>do>for>you",
+  "hyp": "ask>hot>what>your>country>can>do>for>you"
+ },
+ {
+  "ref": "i>heard>my>friend>is>going>into>town>today",
+  "hyp": "yi>heard>miy>friend>is>aoing>into>toun>today"
+ },
+ {
+  "ref": "you>must>be>the>change>you>wish>to>see>in>the>world",
+  "hyp": "you>must>bo>the>change>wou>vish>to>see>in>the>uorld"
+ },
+ {
+  "ref": "when>the>sunlight>strikes>raindrops>in>the>air",
+  "hyp": "when>the>sonlight>striles>raindrops>b>the>asir>"
+ },
+ {
+  "ref": "i>like>when>you>sit>with>me>and>read>the>paper",
+  "hyp": "i>lile>when>you>sit>wth>m>and>read>the>pagper>i"
+ },
+ {
+  "ref": "the>quick>brown>fox>jumps>over>the>lazy>dog",
+  "hyp": "the>quisk>brown>foy>jumps>orhen>the>laxy>coa"
+ },
+ {
+  "ref": "imagine>all>the>people>living>life>in>peace",
+  "hyp": "im'agime>all>the>people>hiving>kfe>in>pec"
+ },
+ {
+  "ref": "i>heard>my>friend>is>going>into>town>today",
+  "hyp": "onoiwyn>>a>yeon>ou>gej>beard>my>friend>os>agouing>into>town>today"
+ },
+ {
+  "ref": "you>must>be>the>change>you>wish>to>see>in>the>world",
+  "hyp": "myou>mist>be>the>chavge>you>wish>to>see>im>the>wonden"
+ },
+ {
+  "ref": "when>the>sunlight>strikes>raindrops>in>the>air",
+  "hyp": "when>the>sunlignt>strikes>rolindrops>in>the>aini"
+ },
+ {
+  "ref": "i>like>when>you>sit>with>me>and>read>the>paper",
+  "hyp": "j>lile>when>kou>sit>with>me>and>read>the>paper"
+ },
+ {
+  "ref": "the>quick>brown>fox>jumps>over>the>lazy>dog",
+  "hyp": "the>quick>brown>foy>jumps>orer>the>lazy>dogi"
+ },
+ {
+  "ref": "imagine>all>the>people>living>life>in>peace",
+  "hyp": "lmagh'ne>all>the>people>liring>life>in>peac"
+ },
+ {
+  "ref": "ask>not>what>your>country>can>do>for>you",
+  "hyp": "nas>mot>what>kour>counthy>ea>do>fon>youu~"
+ },
+ {
+  "ref": "i>heard>my>friend>is>going>into>town>today",
+  "hyp": "i>heard>my>friemd>is>gong>into>toun>todav"
+ },
+ {
+  "ref": "you>must>be>the>change>you>wish>to>see>in>the>world",
+  "hyp": "hyou>must>be>the>change>you>wish>toi>see>in>the>uonld"
+ },
+ {
+  "ref": "when>the>sunlight>strikes>raindrops>in>the>air",
+  "hyp": "mhen>the>sunlightss>nilkes>paindrops>in>the>ainmi"
+ },
+ {
+  "ref": "i>like>when>you>sit>with>me>and>read>the>paper",
+  "hyp": "i>hlke>when>you>sit>with>me>cnd>read>the>paper"
+ },
+ {
+  "ref": "these>are>like>miniature>straws>which>suck>water>up>the>stem~",
+  "hyp": "these>ane>kile>miniatune>stravs>wh,ich>suck>water>up>the>stem>i"
+ },
+ {
+  "ref": "this>produces>annual>rings>in>the>trunk~",
+  "hyp": "qnlis>produces>mnua>>rings>in>thetronk?"
+ },
+ {
+  "ref": "but>the>objects>that>physicists>study>are>still>basically>simple>objects~",
+  "hyp": "put>the>objects>that>physicists>stud>>are>stilk>bas>ically>simble>cbjects~"
+ },
+ {
+  "ref": "we>reach>the>port>twenty>minutes>before>the>ferry>is>set>to>sail~",
+  "hyp": "we>heach>the>port>twenty>minutes>bfore>the>ferry>is>set>to>sail~"
+ },
+ {
+  "ref": "at>that>moment>she>heard>rapid>footsteps~",
+  "hyp": "ft>that>moment>she>paard>rapid>footstops~i"
+ },
+ {
+  "ref": "if>you're>so>intent>on>keeping>the>young>alive>then>why>don't>you>ban>rock>climbing?",
+  "hyp": "if>you're>so>intent>eom>leeping>the>yayoung>alire>then>why>dont>you>pa>rocki>clmbrng>,in"
+ },
+ {
+  "ref": "the>meat>within>was>garnished>with>herbs>and>cooked>in>a>rich>onion>sauce~",
+  "hyp": "the>meat>within>was>garnished>with>herbs>and>cook>ed>in>a>pich>onaon>saicei~"
+ },
+ {
+  "ref": "four>of>the>coach>passengers>are>still>critically>ill~",
+  "hyp": "foun>ofi>the>coach>passengerg>are>still>criticclly>ill"
+ },
+ {
+  "ref": "with>typical>bad>grace>they>did>not>attend>the>barbecue~",
+  "hyp": "w>th>tyopical>bad>grace>they>ciid>not>at>ond>the>parbecue~i"
+ },
+ {
+  "ref": "he>could>have>bailed>out,>he>was>a>stranger>in>a>strange>land,>he>owed>us>nothing~",
+  "hyp": "mhe>could>have>bailed>ort,e>h>wos>a>strogenani>a>strange>land,>he>owed>us>nothng"
+ },
+ {
+  "ref": "there's>a>pineapple>in>the>refrigerator~",
+  "hyp": "there's>a>pineapple>in>the>refrigeratonuii"
+ },
+ {
+  "ref": "i'll>have>to>pray>for>guidance~",
+  "hyp": "ligl>hare>to>rppay>fom>guiidance~"
+ },
+ {
+  "ref": "it>would>be>criminal>not>to>get>him>proper>attention~",
+  "hyp": "st>would>be>cnininal>hot>to>get>him>proper>attertion~"
+ },
+ {
+  "ref": "you>know>that>was>a>brand>new>passport?",
+  "hyp": "you>know>thait>was>a>brend>mew>passport?"
+ },
+ {
+  "ref": "the>scene>was>all>set>for>a>pitched>battle~",
+  "hyp": "the>seene>was>al>set>for>a>pitched>bottle~"
+ },
+ {
+  "ref": "he>hesitated>for>a>moment>before>replying~",
+  "hyp": "he>hesitated>for>a>moment>before>peply'ngumi"
+ },
+ {
+  "ref": "is>that>standard>operating>procedure?",
+  "hyp": "is>that>standard>operating>phocedune??"
+ },
+ {
+  "ref": "the>aim>was>to>build>a>classic>bike~",
+  "hyp": "he>aim>was>to>build>a>classic>bikewi?"
+ },
+ {
+  "ref": "if>they're>playing>another>slow>tune,>i'd>like>to>dance~",
+  "hyp": "if>they're>playing>another>sow>tune,>i'd>kike>to>dancer~"
+ },
+ {
+  "ref": "he>cast>a>furtive>glance>to>left>and>to>right~",
+  "hyp": ">ie>cast>a>fur>ive>ghance>to>left>and>to>rightesi"
+ },
+ {
+  "ref": "the>quick>brown>fox>jumps>over>the>lazy>dog",
+  "hyp": "the>quick>brown>fox>jumps>over>the>laey>dogm"
+ },
+ {
+  "ref": "imagine>all>the>people>living>life>in>peace",
+  "hyp": "yimagine>all>the>people>iving>lkife>in>peacen?"
+ },
+ {
+  "ref": "ask>not>what>your>country>can>do>for>you",
+  "hyp": "ask>not>what>your>country>cnon>do>for>you~"
+ },
+ {
+  "ref": "i>heard>my>friend>is>going>into>town>today",
+  "hyp": "i>heard>my>friend>is>going>into>town>today'lm,,e>?"
+ },
+ {
+  "ref": "you>must>be>the>change>you>wish>to>see>in>the>world",
+  "hyp": "you>must>b>the>change>you>wich>to>sea>in>uhe>world~?"
+ },
+ {
+  "ref": "when>the>sunlight>strikes>raindrops>in>the>air",
+  "hyp": "when>the>sunlignt>strikes>raindrops>wn>the>ain,"
+ },
+ {
+  "ref": "i>like>when>you>sit>with>me>and>read>the>paper",
+  "hyp": "i>ike>when>you>sit>with>me>and>resd>the>papsr>~"
+ },
+ {
+  "ref": "he>fumbled>in>the>pocket>of>his>jacket>with>stiff>frozen>fingers~",
+  "hyp": "he>fumibled>in>the>poemet>of>his>ecket>wrh>styff>froeen>fingere~"
+ },
+ {
+  "ref": "she>is>proud>and>wise>and>speaks>with>authority>of>many>things~",
+  "hyp": "she>is>proud>and>wise>and>speaks>with>aauthority>cf>many>thing,a"
+ },
+ {
+  "ref": "and>you>must>remember>that>this>aunt>of>mine>is>a>much>respected>figure>in>the>community~",
+  "hyp": "and>you>must>rememben>thet>this>aunt>of>mine>is>a>mush>respedted>fgwre>rin>the>community~"
+ },
+ {
+  "ref": "thrown>in>nuts>and>carrots>and>blend~",
+  "hyp": ">saoatlrown>in>nuts>and>carrots>and>blend~i"
+ },
+ {
+  "ref": "rex>removed>the>crocodile>clips>and>disconnected>the>car>battery~",
+  "hyp": "rey>reroved>the>crocodile>clips>and>disconnectred>the>car>baltery~"
+ },
+ {
+  "ref": "soon>the>baskets>were>unpacked~",
+  "hyp": "loom>the>baskets>were>unpacked~e"
+ },
+ {
+  "ref": "would>you>like>me>to>make>you>some>eggs>and>bacon?",
+  "hyp": "would>you>licae>me>to>make>you>some>egg>>ad>bacon"
+ },
+ {
+  "ref": "with>the>pipe>drained,>you>can>attempt>a>repair~",
+  "hyp": "wlth>the>pipe>dnaincd,>you>can>attempt>a>repasn~~"
+ },
+ {
+  "ref": "it>was>almost>like>turning>the>clock>back>a>couple>of>centuries~",
+  "hyp": "it>was>alfost>lile>turning>the>ckook>back>a>couple>of>centuries~"
+ },
+ {
+  "ref": "her>new>coat>was>now>firmly>wrapped>round>her>as>she>waited>for>her>meal~",
+  "hyp": "rher>new>coot>was>now>firmy>wrapped>nound>her>as>she>wai>ed>for>nen>mea~?"
+ },
+ {
+  "ref": "the>farmer>took>off>his>cap>and>wiped>his>brow~",
+  "hyp": "the>farmyer>took>off>his>cap>and>wiped>his>brow~"
+ },
+ {
+  "ref": "a>thicker>shell>presumably>protects>the>snail>better~",
+  "hyp": "a>thicker>shall>prosumably>bretects>the>snail>better~"
+ },
+ {
+  "ref": "are>the>miscreants>aware>that>they>are>guilty>of>trespass>and>criminal>damage?",
+  "hyp": "are>the>miscreants>avare>that>thei>are>gu,iltyfof>tresposs>and>criminal>demagem~"
+ },
+ {
+  "ref": "the>nervous>system>is>becoming>exhausted~",
+  "hyp": "the>narvous>system>is>becoming>exhavstedl~"
+ },
+ {
+  "ref": "the>ruby>in>her>belly>button>stayed>put~",
+  "hyp": "the>ruky>in>hr>bekybuion>stayed>put~"
+ },
+ {
+  "ref": "there>are>hazards>associated>with>sharp>equipment~",
+  "hyp": "trheue>are>hayards>associatred>with>sharp>eauipmento>?"
+ },
+ {
+  "ref": "he>dashed,>without>a>lamp>to>light>his>way~",
+  "hyp": "he>dashed,>without>a>lamp>to>lkight>his>wax~?"
+ },
+ {
+  "ref": "i>still>recognize>that>poem>as>being>utterly>my>own~",
+  "hyp": "i>still>recoghine>that>poem>as>being>utteriy>my>cun~"
+ },
+ {
+  "ref": "the>chief>inspector>kicked>off>her>shoes>and>poured>a>slug>of>single>malt>whisky~",
+  "hyp": "he>chief>inspector>kicked>off>her>snoes>ard>poured>a>slug>of>soing>e>mat>whinskcj"
+ },
+ {
+  "ref": "the>quick>brown>fox>jumps>over>the>lazy>dog",
+  "hyp": "the>suick>broun>foy>jumps>cuer>the>lazy>sog"
+ },
+ {
+  "ref": "imagine>all>the>people>living>life>in>peace",
+  "hyp": "imagline>all>the>people>kiring>hife>in>peacsi"
+ },
+ {
+  "ref": "ask>not>what>your>country>can>do>for>you",
+  "hyp": "csk>rot>whet>yloun>wountry>can>do>for>yow"
+ },
+ {
+  "ref": "i>heard>my>friend>is>going>into>town>today",
+  "hyp": "i>heard>my>froiend>is>going>into>toun>today~"
+ },
+ {
+  "ref": "when>the>sunlight>strikes>raindrops>in>the>air",
+  "hyp": "when>the>sunlight>strikeo>raindnops>in>the>air~"
+ },
+ {
+  "ref": "i>like>when>you>sit>with>me>and>read>the>paper",
+  "hyp": "i>lile>when>you>sit>with>mc>ard>read>the>paper?"
+ },
+ {
+  "ref": "the>quick>brown>fox>jumps>over>the>lazy>dog",
+  "hyp": "ar'uhe>quick>brown>foy>jumps>over>the>lazy>degi"
+ },
+ {
+  "ref": "imagine>all>the>people>living>life>in>peace",
+  "hyp": "imagine>all>the>people>living>hife>in>peace"
+ },
+ {
+  "ref": "ask>not>what>your>country>can>do>for>you",
+  "hyp": "ask>not>what>your>country>car>dofor>youm"
+ },
+ {
+  "ref": "i>heard>my>friend>is>going>into>town>today",
+  "hyp": "i>heard>my>friend>is>going>into>toun>todey~"
+ },
+ {
+  "ref": "you>must>be>the>change>you>wish>to>see>in>the>world",
+  "hyp": "you>must>be>the>chargs>you>wish>to>see>jin>the>uorld"
+ },
+ {
+  "ref": "when>the>sunlight>strikes>raindrops>in>the>air",
+  "hyp": "whe>the>sunlight>strikes>raindreps>in>the>air"
+ },
+ {
+  "ref": "i>like>when>you>sit>with>me>and>read>the>paper",
+  "hyp": "i>like>when>you>sit>with>me>ard>read>the>paper"
+ },
+ {
+  "ref": "quiet,>secluded>places>often>attract>ghost>stories~",
+  "hyp": "luiet,>fecluded>places>often>attract>ghost>stories~"
+ },
+ {
+  "ref": "lean>times>were>getting>leaner~",
+  "hyp": "ean>times>were>getting>aarer~"
+ },
+ {
+  "ref": "this>sunny>yellow>room>is>instantly>cheering~",
+  "hyp": "whis>sunny>yellow>room>is>instantly>cheering~"
+ },
+ {
+  "ref": "strawberry>plants>should>be>on>sale>next>month~",
+  "hyp": "strauberry>plants>should>be>op>sale>next>month"
+ },
+ {
+  "ref": "he>reckons>his>success>on>the>field>depends>on>learning>the>lingo~",
+  "hyp": "pe>reckons>hlis>success>on>the>fielddepends>on>learning>the>llingo~im"
+ },
+ {
+  "ref": "he>required>a>minimum>of>fifty>yards>for>safety~",
+  "hyp": "pe>required>a>miinimum>of>fifty>yards>for>safetyu"
+ },
+ {
+  "ref": "the>blade>snapped>open>with>a>soft>click~",
+  "hyp": "the>blade>srapped>oper>with>o>soft>click~"
+ },
+ {
+  "ref": "he>promised>to>forward>my>mail>and>wished>me>luck~",
+  "hyp": "he>promised>to>forward>mymail>ard>wished>mesluck~e"
+ },
+ {
+  "ref": "there>were>dozens,>but>in>essence>they>boiled>down>to>only>one~",
+  "hyp": "there>uere>dozers,>bot>in>essence>they>boiled>down>to>only>ore"
+ },
+ {
+  "ref": "i>tried>to>reason>but>succeeded>only>in>further>ruffling>her>feathers~",
+  "hyp": "j>tried>to>reason>but>succeeded>onlly>in>further>ruffling>her>feathers~ma"
+ },
+ {
+  "ref": "each>file>has>a>unique>name>by>which>it>is>accessed~",
+  "hyp": "cach>file>has>a>uniguf>name>by>whieh>uit>is>accessed~b"
+ },
+ {
+  "ref": "if>there>is>any>sign>of>cracking>during>operation>we>are>ready~",
+  "hyp": "jpf>there>is>ary>siggar>of>crocking>during>operation>we>are>ready"
+ },
+ {
+  "ref": "can>you>make>the>blind>see?",
+  "hyp": "can>you>make>the>blind>sesn"
+ },
+ {
+  "ref": "her>whole>life>had>been>directed>towards>this>one>task~",
+  "hyp": "her>whole>life>had>been>direoted>towards>this>one>task~"
+ },
+ {
+  "ref": "ace>was>getting>bored>with>her>laser>duel~",
+  "hyp": "ace>was>getting>bored>with>her>ylaser>duel~"
+ },
+ {
+  "ref": "seems>to>me>you>could>grab>him>and>save>the>dough~",
+  "hyp": "ceems>to>me>you>could>grab>him>avd>save>the>dough~"
+ },
+ {
+  "ref": "although>speech>is>immediate>and>flexible,>it>lacks>permanence~",
+  "hyp": "i>aualthough>speecr>is>immediate>ard>frleyible,>it>lacks>parmanenee~"
+ },
+ {
+  "ref": "she>silenced>him>before>he>could>speak,>shaking>her>head>and>putting>her>finger>before>her>lips~",
+  "hyp": "pahe>sileroed>him>before>he>could>speak,>sheking>her>head>ond>put>ig>har>firger>bafore>her>lipsu>"
+ },
+ {
+  "ref": "when>were>you>pregnant?",
+  "hyp": "when>uere>you>pregrart"
+ },
+ {
+  "ref": "a>few>minutes>after>eight,>as>they>watched,>a>black>flag>moved>slowly>up>the>post~",
+  "hyp": "bou>freurlmuinutes>after>eight,>as>they>watohed,>a>black>flag>moved>slowlly>up>the>post~"
+ },
+ {
+  "ref": "the>quick>brown>fox>jumps>over>the>lazy>dog",
+  "hyp": "he>auick>proun>fox>jpumps>over>the>loey>dog"
+ },
+ {
+  "ref": "imagine>all>the>people>living>life>in>peace",
+  "hyp": "imagins>all>the>people>kiving>life>in>peace"
+ },
+ {
+  "ref": "ask>not>what>your>country>can>do>for>you",
+  "hyp": "as>k>rot>what>your>country>car>do>for>you"
+ },
+ {
+  "ref": "i>heard>my>friend>is>going>into>town>today",
+  "hyp": "i>heard>my>frierd>is>going>into>town>troday>"
+ },
+ {
+  "ref": "you>must>be>the>change>you>wish>to>see>in>the>world",
+  "hyp": "you>must>be>the>charge>you>wish>to>sea>in>the>world"
+ },
+ {
+  "ref": "when>the>sunlight>strikes>raindrops>in>the>air",
+  "hyp": "when>the>suikight>strikes>raindrops>in>the>air"
+ },
+ {
+  "ref": "i>like>when>you>sit>with>me>and>read>the>paper",
+  "hyp": "ilkle>when>you>sit>with>me>ard>read>the>paber"
+ },
+ {
+  "ref": "the>quick>brown>fox>jumps>over>the>lazy>dog",
+  "hyp": "the>quick>brown>foy>,iumps>over>the>lazy>dogm>~"
+ },
+ {
+  "ref": "imagine>all>the>people>living>life>in>peace",
+  "hyp": "imagine>all>the>people>living>lise>in>peacei"
+ },
+ {
+  "ref": "ask>not>what>your>country>can>do>for>you",
+  "hyp": "ask>rot>what>your>country>can>do>for>you"
+ },
+ {
+  "ref": "i>heard>my>friend>is>going>into>town>today",
+  "hyp": "i>heard>my>friend>is>going>into>town>todayi"
+ },
+ {
+  "ref": "you>must>be>the>change>you>wish>to>see>in>the>world",
+  "hyp": "you>must>be>the>chanse>you>wish>to>see>in>the>world"
+ },
+ {
+  "ref": "when>the>sunlight>strikes>raindrops>in>the>air",
+  "hyp": "hhe>the>sulisht>strikes>raindrops>in>the>airi"
+ },
+ {
+  "ref": "i>like>when>you>sit>with>me>and>read>the>paper",
+  "hyp": "ilike>wher>you>sit>with>me>erdread>the>paper>ii"
+ },
+ {
+  "ref": "infected>adults>develop>a>cough>and>their>skin>and>ears>turn>blue~",
+  "hyp": "hirfested>acults>oavelap>s>coush>cno>their>skin>and>ears>turn>blue"
+ },
+ {
+  "ref": "i>interrupted,>unable>to>keep>silent~",
+  "hyp": "si>interrupted,>ureblk>to>keep>silent~"
+ },
+ {
+  "ref": "i>dumped>the>tools>in>the>hut~",
+  "hyp": "i>domped>the>tools>in>the>hut~"
+ },
+ {
+  "ref": "within>thirty>seconds>the>army>had>landed~",
+  "hyp": "within>thirty>seconds>the>archy>had>landed"
+ },
+ {
+  "ref": "that's>when>i>threw>up>on>the>carpet~",
+  "hyp": "that's>whe>i>theew>up>on>the>carpeto"
+ },
+ {
+  "ref": "he>didn't>want>to>rub>salt>into>her>wounds~",
+  "hyp": "he>didn't>wnt>to>rob>salt>into>her>woundsk"
+ },
+ {
+  "ref": "shouting>and>swearing,>i>yelled>for>an>epidural~",
+  "hyp": "shouting>ard>swearing,>i>yaled>for>>an>epidurolk"
+ },
+ {
+  "ref": "you>wish>to>purchase>something?",
+  "hyp": "you>wish>to>purchase>somathingl,>>"
+ },
+ {
+  "ref": "lowell>felt>like>a>soldier>on>a>battlefield,>stripped>of>ammunition~",
+  "hyp": "owell>felt>likke>a>soldicr>on>a>battlefield,>stripped>of>ammunition~"
+ },
+ {
+  "ref": "there>are>only>one>or>two>minor>casualties~",
+  "hyp": "trhere>are>cnly>cne>or>two>mincr>casuckties~imvm>w>i>w>~"
+ },
+ {
+  "ref": "he>slipped>out>and>went>to>his>tent,>got>his>revolver,>and>emptied>it>in>the>direction>of>woolley's>tent~",
+  "hyp": "he>slipped>out>and>wet>to>his>terit>>got>his>revelver,>and>emptico>it>in>the>directior>cfwoollerys>tet>my"
+ },
+ {
+  "ref": "the>people>are>very>frightened,>and>only>the>bravest>man>will>cross>the>moor>at>night~",
+  "hyp": "uhe>peopls>are>very>frightered,>and>onl,>the>bravest>man>wii>cross>the>moer>ot>righa~"
+ },
+ {
+  "ref": "her>words>were>barely>audible,>so>light>that>they>threatened>to>float>away>on>the>breeze~",
+  "hyp": "sher>words>wans>banely>audible,>so>lisht>that>tey>threatened>tof>loct>cway>or>the>breale~>"
+ },
+ {
+  "ref": "his>orders>were>quite>specific~",
+  "hyp": "his>onders>were>auits>speoific~"
+ },
+ {
+  "ref": "they>feed>some>material>through>the>printer~",
+  "hyp": "sahesy>fecd>some>mataricl>through>the>printeryi~mi"
+ },
+ {
+  "ref": "if>you>concentrate>on>maintaining>the>correct>heading>your>feet>will>look>after>themselves~",
+  "hyp": "if>you>coneentrete>on>maintaining>the>correat>rheading>your>foet>wil>lookafter>themselesmmii>i"
+ },
+ {
+  "ref": "i'm>cooking>vegetable>curry>for>them~",
+  "hyp": "i'm>cooking>regetebl>curry>for>themii"
+ },
+ {
+  "ref": "the>energetic>reader>is>invited>to>supply>the>details~",
+  "hyp": "ale>erergetic>reader>is>invited>to>suppk>the>detals"
+ },
+ {
+  "ref": "but>i>have>never>seen>such>a>total>lack>of>staff>discipline>in>my>entire>career>in>the>hotel>business~",
+  "hyp": "put>i>houe>rever>seen>such>a>totollack>cf>staff>diseipline>in>my>ertine>carecr>in>the>ho>edl>busincss~>p?>>"
+ },
+ {
+  "ref": "a>wounded>elephant>is>a>dangerous>elephant~",
+  "hyp": "a>wounded>elephat>is>a>dargercus>elphant"
+ },
+ {
+  "ref": "the>quick>brown>fox>jumps>over>the>lazy>dog",
+  "hyp": "the>quick>brown>fox>sumps>ousr>the>laz>>oog>"
+ },
+ {
+  "ref": "imagine>all>the>people>living>life>in>peace",
+  "hyp": "imagine>cll>the>peopt>living>tfo>in>peace"
+ },
+ {
+  "ref": "ask>not>what>your>country>can>do>for>you",
+  "hyp": "ysk>ret>what>your>country>cri>do>for>yovm"
+ },
+ {
+  "ref": "i>heard>my>friend>is>going>into>town>today",
+  "hyp": "ilheard>my>frierd>is>soing>into>town>today~"
+ },
+ {
+  "ref": "you>must>be>the>change>you>wish>to>see>in>the>world",
+  "hyp": "you>mist>be>the>change>yuu>wish>to>ses>n>the>world"
+ },
+ {
+  "ref": "when>the>sunlight>strikes>raindrops>in>the>air",
+  "hyp": "kher>the>swlisht>strikes>raindrops>in>the>air~"
+ },
+ {
+  "ref": "i>like>when>you>sit>with>me>and>read>the>paper",
+  "hyp": "mini>kike>whe>you>sit>with>lme>and>read>the>peper"
+ },
+ {
+  "ref": "imagine>all>the>people>living>life>in>peace",
+  "hyp": "imasne>a>l>the>pacple>living>lise>in>peass"
+ },
+ {
+  "ref": "ask>not>what>your>country>can>do>for>you",
+  "hyp": "asl>nat>whet>youn>country>coi>do>for>you"
+ },
+ {
+  "ref": "i>heard>my>friend>is>going>into>town>today",
+  "hyp": "i>heand>miy>friend>is>goinf>into>tovn>todoy"
+ },
+ {
+  "ref": "you>must>be>the>change>you>wish>to>see>in>the>world",
+  "hyp": "kou>mest>be>the>change>yau>wish>to>see>in>the>world"
+ },
+ {
+  "ref": "when>the>sunlight>strikes>raindrops>in>the>air",
+  "hyp": "whe>the>sunlig>t>strikkes>raindops>fn>the>ain~"
+ },
+ {
+  "ref": "i>like>when>you>sit>with>me>and>read>the>paper",
+  "hyp": "ilne>wher>you>sit>with>me>and>read>the>pape"
+ },
+ {
+  "ref": "earnings>per>share>for>the>quarter>were>negligible~",
+  "hyp": "avnings>per>shee>for>the>quarter>vere>slisible~iak"
+ },
+ {
+  "ref": "he>was>fourteen>then,>thin>and>very>dark,>with>the>intensity>of>adolescence~",
+  "hyp": "he>was>fourtcen>ther,ithin>and>vevy>dank,>nith>the>intesityi>f>adolescencen~"
+ },
+ {
+  "ref": "he>preferred>messing>around>with>wires>and>bolts>and>things~",
+  "hyp": "he>profemed>messng>anaund>with>wines>cd>botts>and>thing>wwiin"
+ },
+ {
+  "ref": "the>other>battalions>were>infected>by>the>panic>and>also>fled~",
+  "hyp": "owale>ather>bettalions>wsrs>irfecteo>hythe>ponek>aand>alss>fied~"
+ },
+ {
+  "ref": "and>i'm>particularly>immune>to>crocodile>tears~",
+  "hyp": "evd>v'mlpavticulamy>immine>to>cuocode>teansi"
+ },
+ {
+  "ref": "the>access>door>was>somewhere>in>that>square~",
+  "hyp": ">ahe>access>ooor>wes>somevhere>in>thet>squaremi"
+ },
+ {
+  "ref": "in>the>world>that>he>created,>there>were>no>wars,>no>political>disputes,>no>dangers~",
+  "hyp": "min>the>uor>o>that>ho>crected,>there>were>no>wans,>ne>plitica>>dispotes,>ro>davgers~wm~"
+ },
+ {
+  "ref": "who's>liable>to>pay>the>funeral>expenses?",
+  "hyp": "wle's>habla>to>pay>the>funenelleypenses>"
+ },
+ {
+  "ref": "this>time>cheering>broke>out>in>the>ranks~",
+  "hyp": "thhis>tine>ohecving>broke>out>in>the>ienks~wi?"
+ },
+ {
+  "ref": "did>you>win>your>hat>trick?",
+  "hyp": "did>you>win>youn>net>trickki"
+ },
+ {
+  "ref": "this>tale>he>was>telling>was>surely>a>lie~",
+  "hyp": "this>ta>e>he>was>telling>was>sunely>c>lis~"
+ },
+ {
+  "ref": "and>she>marched>off>without>looking>back~",
+  "hyp": "sa>d>she>manchad>cfo>witheutt>loo>kng>basleui"
+ },
+ {
+  "ref": "it>was>obvious>that>she>was>very>upset>and>alarmed~",
+  "hyp": "it>was>apious>thet>she>was>revy>ypeot>aud>alamed,iiam~"
+ },
+ {
+  "ref": "has>the>furniture>been>in>store>for>very>long?",
+  "hyp": "has>the>fornitune>beer>in>store>for>very>long>mi?~"
+ },
+ {
+  "ref": "now>the>colonial>era>has>gone,>at>least>in>name,>but>things>haven't>changed~",
+  "hyp": "hou>the>oolonialera>has>fone,>ot>tecst>in>rame,>bol>theings>hausiit>oenensedii~"
+ },
+ {
+  "ref": "the>countryside>here>was>so>different>from>her>native>dales>and>moors~",
+  "hyp": "the>courtryside>hene>was>so>different>from>hev>netive>dales>andmoons~iw"
+ },
+ {
+  "ref": "he>walked>briskly>to>the>door>then>halted~",
+  "hyp": "he>wakecd>beiskkh>to>the>docn>then>heltedi"
+ },
+ {
+  "ref": "for>two>long>years>i>lived>the>life>of>a>slave~",
+  "hyp": "for>two>lang>yoans>i>lonedithe>life>cfna>siavemm"
+ },
+ {
+  "ref": "imagine>all>the>people>living>life>in>peace",
+  "hyp": "imegine>all>the>paople>hiving>life>in>peasei"
+ },
+ {
+  "ref": "ask>not>what>your>country>can>do>for>you",
+  "hyp": "ssk>rot>what>your>country>cwr>do>for>yov"
+ },
+ {
+  "ref": "i>heard>my>friend>is>going>into>town>today",
+  "hyp": "ilheand>my>friend>is>going>into>toin>today"
+ },
+ {
+  "ref": "you>must>be>the>change>you>wish>to>see>in>the>world",
+  "hyp": "youimest>be>the>change>yo>wish>to>ses>in>the>wonld>i"
+ },
+ {
+  "ref": "when>the>sunlight>strikes>raindrops>in>the>air",
+  "hyp": "whe>the>sxlig>t>strikes>raincrops>in>the>aibia"
+ },
+ {
+  "ref": "i>like>when>you>sit>with>me>and>read>the>paper",
+  "hyp": "illikke>when>you>sit>wiitlne>andread>the>peporip"
+ },
+ {
+  "ref": "the>quick>brown>fox>jumps>over>the>lazy>dog",
+  "hyp": "the>quick>brown>foy>jumps>ouer>the>lazy>dog>"
+ },
+ {
+  "ref": "imagine>all>the>people>living>life>in>peace",
+  "hyp": "ymagine>all>tha>peopl>living>life>in>peaceu>c"
+ },
+ {
+  "ref": "ask>not>what>your>country>can>do>for>you",
+  "hyp": "sk>rot>what>your>country>can>io>fon>youa"
+ },
+ {
+  "ref": "you>must>be>the>change>you>wish>to>see>in>the>world",
+  "hyp": "you>must>be>the>chanje>you>wisn>to>see>in>the>worldib>"
+ },
+ {
+  "ref": "when>the>sunlight>strikes>raindrops>in>the>air",
+  "hyp": "when>tho>sur>ight>strikes>raindrops>in>the>air>m"
+ },
+ {
+  "ref": "i>like>when>you>sit>with>me>and>read>the>paper",
+  "hyp": "i>lile>whan>you>sit>wnith>me>ano>noce>the>paper>"
+ },
+ {
+  "ref": "the>water>was>ruining>his>leather>jacket~",
+  "hyp": "he>water>was>ruinling>his>leather>jocolet"
+ },
+ {
+  "ref": "the>victims>lay>dead>in>the>apartment~",
+  "hyp": "he>victims>ly>deae>in>the>apartment~>"
+ },
+ {
+  "ref": "newman>held>the>automatic>in>the>palm>of>his>hand~",
+  "hyp": "peeman>hald>the>automatic>in>the>pelm>of>fsis>haud~iempm>wie"
+ },
+ {
+  "ref": "you>could>both>stay>on>in>your>respective>jobs~",
+  "hyp": "tyou>could>be>h>stay>n>in>your>respective>jopsmi"
+ },
+ {
+  "ref": "celia>constantly>refers>to>her>mother's>drowning>accident~",
+  "hyp": "celic>constantliy>refers>to>har>motrers>drownins>acaidentn"
+ },
+ {
+  "ref": "which>market>segments>in>each>country>will>be>selected?",
+  "hyp": "ihich>market>sesmerts>in>each>country>wil>be>ealeted?w"
+ },
+ {
+  "ref": "there's>a>veto>across>the>board>on>any>increase~",
+  "hyp": "herecs>a>veto>across>the>board>cn>ay>incncase~i>"
+ },
+ {
+  "ref": "but>as>often>happened,>fate>dealt>out>a>different>hand~",
+  "hyp": "but>as>ofter>happened,>fate>eealt>out>a>dicferent>bakd"
+ },
+ {
+  "ref": "suspicion>was>inherent>in>the>super>rich~",
+  "hyp": "suspicicn>was>inherent>in>the>super>riichri"
+ },
+ {
+  "ref": "the>eye>either>functions>as>a>whole,>or>not>at>all~",
+  "hyp": "rche>eye>either>fonctions>as>a>whals,>on>rotet>allmii"
+ },
+ {
+  "ref": "he'd>spent>the>last>few>days>bouncing>from>resort>to>resort~",
+  "hyp": "be'd>spent>the>last>fw>days>bourcing>fron>rcsort>wo>rosortni"
+ },
+ {
+  "ref": "but>now>i>thought,>he's>a>worm,>he's>squashable~",
+  "hyp": "b>t>rou>i>tho>g>t,>he's>a>worm,>he's>cuashabem>in~"
+ },
+ {
+  "ref": "it>was>found>abandoned>a>short>distance>away>with>the>engine>still>running~",
+  "hyp": "it>was>found>abandaned>a>shint>distanpse>away>with>the>ens>ine>still>runvirg>i"
+ },
+ {
+  "ref": "on>the>lower>slopes>was>a>large>herd>of>cows~",
+  "hyp": "cn>the>louer>skopes>wos>a>tnse>ard>af>cows~i"
+ },
+ {
+  "ref": "the>mother>snapped>back>at>him>and>frowned~",
+  "hyp": "he>mother>srapped>back>at>him>co>fraumedn"
+ },
+ {
+  "ref": "their>patient>was>still>alive>but>his>condition>was>deteriorating>visibly~",
+  "hyp": "wihein>patiert>was>still>alive>but>his>condition>was>detericnating>visibly~i>"
+ },
+ {
+  "ref": "his>tone>had>developed>an>edge>to>it~",
+  "hyp": "lis>tone>had>denelaped>wn>codge>to>it>>i"
+ },
+ {
+  "ref": "daisy>leaned>forward,>at>once>horrified>and>fascinated~",
+  "hyp": "daisy>ceancd>foruard,>at>once>horrificd>avd>fascinoted>b"
+ },
+ {
+  "ref": "the>tiny>cabin>offered>no>opportunity>for>retreat~",
+  "hyp": "tha>tiny>caban>offerel>no>oppotunity>for>vetreot~ibfi"
+ },
+ {
+  "ref": "why>did>i>have>to>fall>for>a>suicidal>maniac?",
+  "hyp": "why>did>i>have>to>fal>for>a>suicida>>maniaci>i"
+ },
+ {
+  "ref": "the>quick>brown>fox>jumps>over>the>lazy>dog",
+  "hyp": "the>quic>prown>fox>mumps>ie>the>ozy>dos>na>~"
+ },
+ {
+  "ref": "imagine>all>the>people>living>life>in>peace",
+  "hyp": "imes>e>ci>tha>psons>vivins>cife>in>peace"
+ },
+ {
+  "ref": "ask>not>what>your>country>can>do>for>you",
+  "hyp": "sk>rot>what>your>courtry>car>ao>for>you"
+ },
+ {
+  "ref": "i>heard>my>friend>is>going>into>town>today",
+  "hyp": "i>heavd>my>friend>is>guins>intu>tow>today"
+ },
+ {
+  "ref": "you>must>be>the>change>you>wish>to>see>in>the>world",
+  "hyp": "you>most>be>the>change>you>wis>>to>soe>in>te>won>ai"
+ },
+ {
+  "ref": "when>the>sunlight>strikes>raindrops>in>the>air",
+  "hyp": "her>the>sun>isrt>strikes>raindops>in>th>ainan"
+ },
+ {
+  "ref": "i>like>when>you>sit>with>me>and>read>the>paper",
+  "hyp": "i>kike>wver>yo>sif>with>me>avd>naod>the>paperiii"
+ }
+]
