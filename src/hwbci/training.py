@@ -15,14 +15,6 @@ from .text import encode, error_rates
 from .types import Trial
 
 
-def bin_trial(x: np.ndarray, bin_size: int) -> np.ndarray:
-    """Average ``bin_size`` consecutive 10 ms bins (trailing partial bin dropped)."""
-    if bin_size == 1:
-        return x
-    n = x.shape[0] // bin_size
-    return x[: n * bin_size].reshape(n, bin_size, -1).mean(1)
-
-
 def collate(
     xs: list[np.ndarray], texts: list[str] | None, days: list[int]
 ) -> dict[str, torch.Tensor]:
@@ -30,7 +22,7 @@ def collate(
     lengths = torch.tensor([len(x) for x in xs])
     x = torch.zeros(len(xs), int(lengths.max()), xs[0].shape[1])
     for i, a in enumerate(xs):
-        x[i, : len(a)] = torch.from_numpy(a)
+        x[i, : len(a)] = torch.from_numpy(a.astype(np.float32))
     batch = {"x": x, "lengths": lengths, "day": torch.tensor(days)}
     if texts is not None:
         tg = [torch.tensor(encode(t)) for t in texts]
@@ -73,6 +65,7 @@ class TrainConfig:
     white_sd: float = 0.8
     offset_sd: float = 0.6
     walk_sd: float = 0.02
+    aug_warmup: int = 0  # steps over which augmentation ramps linearly from 0 to full
     use_day_layer: bool = False
     seed: int = 0
     eval_every: int = 500
@@ -145,7 +138,14 @@ def train(
             [train_trials[i].text for i in idx],
             [train_trials[i].session for i in idx],
         )
-        x = augment(batch["x"].to(device), cfg.white_sd, cfg.offset_sd, cfg.walk_sd, gen)
+        scale = min(1.0, step / cfg.aug_warmup) if cfg.aug_warmup else 1.0
+        x = augment(
+            batch["x"].to(device),
+            scale * cfg.white_sd,
+            scale * cfg.offset_sd,
+            scale * cfg.walk_sd,
+            gen,
+        )
         lp, ol = model(x, batch["lengths"].to(device), batch["day"].to(device))
         loss = ctc(lp.transpose(0, 1), batch["targets"], ol.cpu(), batch["target_lengths"])
         opt.zero_grad()

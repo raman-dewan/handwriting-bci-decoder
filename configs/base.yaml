@@ -1,0 +1,20 @@
+# Causal (real-time-capable) GRU decoder, official HeldOutBlocks partition.
+name: base
+split: HeldOutBlocks   # or HeldOutTrials (the authors' official partitions)
+norm_mode: block       # global | session | block
+hidden: 256
+layers: 2
+stride: 4              # model steps are bin_size * stride * 10 ms = 80 ms
+bin_size: 2
+smooth_sd: 2.0
+dropout: 0.2
+bidirectional: false
+steps: 4000
+batch_size: 16
+lr: 0.002
+white_sd: 0.6
+offset_sd: 0.6
+walk_sd: 0.01
+aug_warmup: 1500       # augmentation ramps up linearly; without this training stalls (see LEARNING.md)
+seed: 0
+final: false           # true = also evaluate once on the official test partition
