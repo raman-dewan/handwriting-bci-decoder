@@ -16,3 +16,4 @@ class Trial:
     session: int  # index into the list of sessions in date order
     block: int  # recording block number within the session
     condition: str = ""
+    idx: int = -1  # sentence index within its session file (0-based, before exclusions)
