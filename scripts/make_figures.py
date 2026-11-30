@@ -83,7 +83,31 @@ def per_session() -> None:
     plt.close(fig)
 
 
+def lm_weight() -> None:
+    """Validation CER versus LM weight (ablation of the language-model weight)."""
+    files = [R / "lm_decoding" / "tune_val.csv", R / "lm_decoding" / "tune_val_ext.csv"]
+    if not files[0].exists():
+        return
+    d = pd.concat([pd.read_csv(f) for f in files if f.exists()])
+    fig, ax = plt.subplots(figsize=(5, 3.4))
+    for kind, label in [("base", "causal GRU"), ("bidir", "bidirectional GRU")]:
+        g = d[d["run"].str.startswith(kind) & (d["decoder"] == "beam + LM") & (d["bonus"] == 2.0)]
+        m = g.groupby("lm_weight")["cer"].mean()
+        ax.plot(m.index, m.values, "o-", color=COL[kind], label=label)
+        raw = d[d["run"].str.startswith(kind) & (d["decoder"] == "beam (no LM)")]["cer"].mean()
+        ax.axhline(raw, color=COL[kind], ls=":", lw=1)
+    ax.set_xlabel("LM weight (insertion bonus = 2.0)")
+    ax.set_ylabel("validation CER (%)")
+    ax.set_title("Language-model weight (dotted = no LM)")
+    ax.legend(frameon=False)
+    ax.grid(alpha=0.3)
+    fig.tight_layout()
+    fig.savefig(F / "lm_weight.png", dpi=150)
+    plt.close(fig)
+
+
 if __name__ == "__main__":
+    lm_weight()
     training_curves()
     per_session()
     print("figures written to", F)

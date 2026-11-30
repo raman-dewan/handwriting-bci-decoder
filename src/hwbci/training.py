@@ -123,7 +123,11 @@ def train(
     gen = torch.Generator(device=device).manual_seed(cfg.seed)
     n_ch = train_arrays[0].shape[1]
     model = build_model(cfg, n_ch, n_days).to(device)
-    opt = torch.optim.AdamW(model.parameters(), lr=cfg.lr, weight_decay=cfg.weight_decay)
+    day = [p for n, p in model.named_parameters() if n.startswith("day_")]
+    rest = [p for n, p in model.named_parameters() if not n.startswith("day_")]
+    # no weight decay on the per-day layers: they should stay near the identity, not shrink to zero
+    groups = [{"params": rest}] + ([{"params": day, "weight_decay": 0.0}] if day else [])
+    opt = torch.optim.AdamW(groups, lr=cfg.lr, weight_decay=cfg.weight_decay)
     sched = torch.optim.lr_scheduler.OneCycleLR(
         opt, max_lr=cfg.lr, total_steps=cfg.steps, pct_start=0.1
     )

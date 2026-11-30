@@ -155,6 +155,7 @@ def run_official(cfg: dict, out_root: Path = Path("results/runs"), ckpt_dir=Path
                 indent=1,
             )
         )
+    save_logprobs(model, va, a_va, device, ckpt_dir / f"{name}_val_logprobs.npz")
     if final:
         save_logprobs(model, te, a_te, device, ckpt_dir / f"{name}_test_logprobs.npz")
     ckpt_dir.mkdir(exist_ok=True)

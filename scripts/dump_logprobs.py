@@ -21,11 +21,25 @@ ap.add_argument("--device", default="cuda" if torch.cuda.is_available() else "cp
 a = ap.parse_args()
 ck = torch.load(Path("runs") / f"{a.name}.pt", weights_only=False, map_location=a.device)
 tc, extra = split_config(ck["cfg"])
-assert extra.get("final"), "only final runs may touch the test partition"
 names, trials = load_all()
-_, _, te = official_split(names, trials, extra["split"], seed=tc.seed)
-arrays = prepare(te, extra["norm_mode"], ck["stats"], tc.bin_size)
+_, va, te = official_split(names, trials, extra["split"], seed=tc.seed)
+del trials
 model = build_model(tc, 192, len(names)).to(a.device)
 model.load_state_dict(ck["model"])
-save_logprobs(model, te, arrays, a.device, Path("runs") / f"{a.name}_test_logprobs.npz")
+mode = extra["norm_mode"]
+save_logprobs(
+    model,
+    va,
+    prepare(va, mode, ck["stats"], tc.bin_size),
+    a.device,
+    Path("runs") / f"{a.name}_val_logprobs.npz",
+)
+if extra.get("final"):  # the test partition is only touched by runs marked final
+    save_logprobs(
+        model,
+        te,
+        prepare(te, mode, ck["stats"], tc.bin_size),
+        a.device,
+        Path("runs") / f"{a.name}_test_logprobs.npz",
+    )
 print("saved", a.name)
