@@ -59,6 +59,23 @@ def official_split(
     return train_t, val_t, test_t
 
 
+@torch.no_grad()
+def save_logprobs(model, trials, arrays, device, path: Path) -> None:
+    """Store per-sentence log-probabilities (float16) so decoders can run without the data."""
+    from .training import collate
+
+    model.eval()
+    out = {}
+    for i, (t, a) in enumerate(zip(trials, arrays, strict=True)):
+        b = collate([a], None, [t.session])
+        lp, ol = model(b["x"].to(device), b["lengths"].to(device), b["day"].to(device))
+        out[f"lp_{i}"] = lp[0, : int(ol[0])].cpu().numpy().astype(np.float16)
+    out["refs"] = np.array([t.text for t in trials])
+    out["sessions"] = np.array([t.session for t in trials])
+    path.parent.mkdir(exist_ok=True)
+    np.savez_compressed(path, **out)
+
+
 def load_config(path: str | None, overrides: list[str]) -> dict:
     """YAML file + ``key=value`` overrides -> dict (values parsed as YAML)."""
     cfg = yaml.safe_load(Path(path).read_text()) if path else {}
@@ -138,6 +155,8 @@ def run_official(cfg: dict, out_root: Path = Path("results/runs"), ckpt_dir=Path
                 indent=1,
             )
         )
+    if final:
+        save_logprobs(model, te, a_te, device, ckpt_dir / f"{name}_test_logprobs.npz")
     ckpt_dir.mkdir(exist_ok=True)
     torch.save({"model": model.state_dict(), "cfg": cfg, "stats": stats}, ckpt_dir / f"{name}.pt")
     return summary

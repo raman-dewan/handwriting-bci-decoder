@@ -1,0 +1,89 @@
+"""Make figures from the logged results in results/ (whatever exists is plotted).
+
+python scripts/make_figures.py
+"""
+
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+import matplotlib
+
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+import pandas as pd
+
+from hwbci.text import bootstrap_ci, error_rates
+
+R = Path("results")
+F = Path("figures")
+F.mkdir(exist_ok=True)
+COL = {"base": "#2a6fdb", "bidir": "#d9622b"}
+
+
+def training_curves() -> None:
+    fig, axes = plt.subplots(1, 2, figsize=(9, 3.3), sharey=True)
+    found = False
+    for ax, split in zip(axes, ["blocks", "trials"], strict=True):
+        for kind, label in [("base", "causal GRU"), ("bidir", "bidirectional GRU")]:
+            p = R / "runs" / f"{kind}_{split}" / "history.csv"
+            if p.exists():
+                h = pd.read_csv(p)
+                ax.plot(h["step"], h["val_cer"], "o-", color=COL[kind], label=label)
+                found = True
+        ax.set_title(f"HeldOut{split.capitalize()} (validation)")
+        ax.set_xlabel("training step")
+        ax.grid(alpha=0.3)
+    axes[0].set_ylabel("validation CER (%)")
+    axes[0].legend(frameon=False)
+    if found:
+        fig.tight_layout()
+        fig.savefig(F / "training_curves.png", dpi=150)
+    plt.close(fig)
+
+
+def per_session() -> None:
+    fig, axes = plt.subplots(1, 2, figsize=(10, 3.4), sharey=True)
+    found = False
+    for ax, split in zip(axes, ["blocks", "trials"], strict=True):
+        width = 0.38
+        for j, (kind, label) in enumerate([("base", "causal"), ("bidir", "bidirectional")]):
+            p = R / "runs" / f"{kind}_{split}" / "test_predictions.json"
+            if not p.exists():
+                continue
+            found = True
+            d = pd.DataFrame(json.loads(p.read_text()))
+            sess = sorted(d["session"].unique())
+            vals, err = [], []
+            for s in sess:
+                g = d[d["session"] == s]
+                cer = error_rates(g["ref"].tolist(), g["hyp"].tolist())["cer"]
+                lo, hi = bootstrap_ci(g["ref"].tolist(), g["hyp"].tolist(), n=300)
+                vals.append(cer)
+                err.append([cer - lo, hi - cer])
+            x = [i + (j - 0.5) * width for i in range(len(sess))]
+            ax.bar(
+                x,
+                vals,
+                width,
+                color=COL[kind],
+                label=label,
+                yerr=list(zip(*err, strict=True)),
+                capsize=2,
+            )
+            ax.set_xticks(range(len(sess)), [s[3:] for s in sess], rotation=60, fontsize=7)
+        ax.set_title(f"HeldOut{split.capitalize()} test, per session")
+        ax.grid(axis="y", alpha=0.3)
+    axes[0].set_ylabel("greedy CER (%)")
+    axes[0].legend(frameon=False)
+    if found:
+        fig.tight_layout()
+        fig.savefig(F / "per_session_cer.png", dpi=150)
+    plt.close(fig)
+
+
+if __name__ == "__main__":
+    training_curves()
+    per_session()
+    print("figures written to", F)
