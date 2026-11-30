@@ -55,3 +55,36 @@ def md(frame: pd.DataFrame) -> str:
 
 
 print(md(df))
+
+
+def pm(s: pd.Series) -> str:
+    """mean +- sample SD over seeds ("-" when there is only one seed)."""
+    return f"{s.mean():.1f} +- {s.std(ddof=1):.1f}" if len(s) > 1 else f"{s.mean():.1f} (1 seed)"
+
+
+def lm_tables() -> None:
+    """Raw vs LM-assisted test results, mean +- SD over training seeds (separate rows)."""
+    files = sorted(Path("results/lm_decoding").glob("test_*.csv"))
+    if not files:
+        return
+    d = pd.concat([pd.read_csv(f) for f in files])
+    d["model"] = d["run"].str.replace(r"_s\d+$", "", regex=True)
+    out = []
+    for (model, dec), g in d.groupby(["model", "decoder"], sort=False):
+        n = len(g)
+        out.append(
+            {
+                "model": model,
+                "decoder": dec,
+                "seeds": n,
+                "CER %": pm(g.cer),
+                "WER %": pm(g.wer),
+            }
+        )
+    t = pd.DataFrame(out)
+    t.to_csv("results/main_results.csv", index=False)
+    print("\n" + md(t))
+    Path("results/main_results.md").write_text(md(t))
+
+
+lm_tables()

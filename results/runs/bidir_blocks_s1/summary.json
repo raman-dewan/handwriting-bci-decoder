@@ -1,0 +1,19 @@
+{
+  "name": "bidir_blocks_s1",
+  "split": "HeldOutBlocks",
+  "norm_mode": "block",
+  "seed": 1,
+  "git_commit": "362639a",
+  "n_train": 403,
+  "n_val": 99,
+  "n_test": 228,
+  "n_params": 2775072,
+  "val": {
+    "cer": 5.723245785966288,
+    "wer": 23.74616171954964
+  },
+  "test": {
+    "cer": 8.99811979586355,
+    "wer": 31.48487626031164
+  }
+}

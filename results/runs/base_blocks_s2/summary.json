@@ -1,0 +1,19 @@
+{
+  "name": "base_blocks_s2",
+  "split": "HeldOutBlocks",
+  "norm_mode": "block",
+  "seed": 2,
+  "git_commit": "362639a",
+  "n_train": 403,
+  "n_val": 99,
+  "n_test": 228,
+  "n_params": 1190944,
+  "val": {
+    "cer": 8.820070560564485,
+    "wer": 35.51688843398158
+  },
+  "test": {
+    "cer": 12.865968305130272,
+    "wer": 43.996333638863426
+  }
+}

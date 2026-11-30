@@ -3,8 +3,9 @@
 [![CI](https://github.com/raman-dewan/handwriting-bci-decoder/actions/workflows/ci.yml/badge.svg)](https://github.com/raman-dewan/handwriting-bci-decoder/actions/workflows/ci.yml)
 
 Decoding attempted handwriting from motor-cortex activity into text, re-implemented in PyTorch with
-end-to-end CTC training on whole sentences. Data: Willett et al. (2021). **Status: v0.1.0** - data pipeline,
-CTC decoder, greedy decoding. Language-model decoding, cross-day stability and the demo come in later releases.
+end-to-end CTC training on whole sentences. Data: Willett et al. (2021). **Status: v0.2.0** - data pipeline,
+CTC decoder, greedy decoding, character n-gram language-model beam search, comparison with the paper. Cross-day
+stability and the demo come in later releases.
 
 ## Data (please read)
 * **Willett, F. R., Avansino, D. T., Hochberg, L. R., Henderson, J. M. & Shenoy, K. V. (2021).**
@@ -20,42 +21,70 @@ CTC decoder, greedy decoding. Language-model decoding, cross-day stability and t
 * The authors' code is under a Stanford non-commercial license, so **none of it is used here**; it was read only
   to confirm preprocessing facts. Everything in `src/` is written from the dataset readme and the paper.
 
-## What is implemented (v0.1.0)
+## What is implemented
 * `hwbci.data` loads `sentences.mat` for every session; `hwbci.normalize` offers `global`, `session`, `block` modes.
 * `hwbci.model.CTCDecoder`: Gaussian smoothing, bin-stacking, GRU stack (causal or bidirectional), CTC head.
   Optional per-day input layer (used in the stability experiment).
-* Augmentation of the types the authors describe: white noise, constant per-channel offset, random-walk drift.
+* Augmentation of the types the authors describe: white noise, constant per-channel offset, random-walk drift
+  (ramped up over the first steps; see caveats).
 * Evaluation on the authors' two official partitions, **HeldOutBlocks** (later blocks held out; harder) and
   **HeldOutTrials** (random sentences held out). Test sentences are touched only by runs marked `final: true`.
-* Greedy CTC decoding, corpus-level CER / WER (periods ignored, as in the original), bootstrap intervals.
+  No test sentence has identical text in its training partition (checked).
+* Decoders: greedy CTC; CTC prefix beam search; beam search fused with a **character 6-gram language model**
+  (`hwbci.lm`, interpolated absolute discounting) trained on 150 M characters of WikiText-103 (CC BY-SA 3.0, text
+  from Wikipedia; not the dataset's sentences). The LM weight and insertion bonus were tuned on **validation**
+  log-probabilities only, then fixed (weight 1.0, bonus 3.0) for every test number below.
+* Corpus-level CER / WER (periods ignored, as in the original), bootstrap intervals over test sentences.
 
-## Results (v0.1.0, raw greedy decoding, no language model)
-Single training seed each (seed 0); see the caveat below.
+## Results (raw decoding and language-model-assisted decoding are separate rows)
+Held-out **test** sentences of the authors' partitions. HeldOutBlocks: mean +- sample SD over 3 training seeds
+(228 sentences). HeldOutTrials: 1 seed (63 sentences, so wide uncertainty).
 
-| model | partition | test sentences | params | CER % (95% CI) | WER % (95% CI) |
-|---|---|---|---|---|---|
-| causal GRU (2x256) | HeldOutBlocks | 228 | 1.19 M | 12.7 (11.7-13.8) | 42.5 (40.0-44.9) |
-| bidirectional GRU (2x256) | HeldOutBlocks | 228 | 2.78 M | 10.3 (9.5-11.1) | 34.6 (32.4-36.5) |
-| causal GRU (2x256) | HeldOutTrials | 63 | 1.19 M | 8.2 (6.6-9.7) | 34.2 (29.0-39.4) |
-| bidirectional GRU (2x256) | HeldOutTrials | 63 | 2.78 M | 4.5 (3.8-5.3) | 20.3 (16.7-24.0) |
+| model | partition | decoder | CER % | WER % |
+|---|---|---|---|---|
+| causal GRU (1.19 M params) | HeldOutBlocks | greedy (raw) | 12.8 +- 0.2 | 43.7 +- 1.1 |
+| causal GRU | HeldOutBlocks | beam, no LM (raw) | 12.9 +- 0.1 | 43.6 +- 0.8 |
+| causal GRU | HeldOutBlocks | beam + char 6-gram LM | 5.7 +- 0.1 | 14.8 +- 0.4 |
+| bidirectional GRU (2.78 M) | HeldOutBlocks | greedy (raw) | 9.3 +- 0.8 | 32.2 +- 2.1 |
+| bidirectional GRU | HeldOutBlocks | beam, no LM (raw) | 9.4 +- 0.8 | 31.9 +- 2.2 |
+| bidirectional GRU | HeldOutBlocks | beam + char 6-gram LM | 3.9 +- 0.4 | 10.2 +- 1.0 |
+| causal GRU | HeldOutTrials | greedy (raw) | 8.2 | 34.2 |
+| causal GRU | HeldOutTrials | beam + char 6-gram LM | 2.6 | 8.8 |
+| bidirectional GRU | HeldOutTrials | greedy (raw) | 4.5 | 20.3 |
+| bidirectional GRU | HeldOutTrials | beam + char 6-gram LM | 1.0 | 4.4 |
 
-Intervals resample test *sentences*; they do not capture training-seed variance.
+Per-run numbers with bootstrap intervals: `results/summary.csv`; tuning history: `results/tuning_val.csv`,
+`results/lm_decoding/tune_val*.csv`.
 
-**Comparison with the paper (context only, conditions differ).** The paper reports 94.1% raw online character
-accuracy (about 5.9% CER) while the participant was being decoded in real time, and over 99% offline with an
-autocorrect step. My raw decoder is **worse than the paper's raw online number** on the harder HeldOutBlocks
-partition (12.7% causal / 10.3% bidirectional CER) and closer on the easier HeldOutTrials partition. Differences:
-the paper's online figure is from different sentences recorded with the real-time decoder, the original
-pipeline uses HMM-aligned labels, synthetic-sentence augmentation, far longer training (100k batches) and
-single-letter data for normalisation; mine trains 4,000 steps on sentences only.
+Examples (bidirectional model, HeldOutBlocks; the LM does not always help - see the first):
 
+| reference | raw greedy | + language model |
+|---|---|---|
+| i heard my friend is going into town today | i heard myffrdend is going into town toda? | i heard my serend is going into town toda~ |
+| ask not what your country can do for you | ask mot what your counthy ea do fon youv? | ask not what your counthy ca do for you? |
+
+**Comparison with the paper (context only; conditions differ).** The paper reports 94.1% raw online character
+accuracy (about 5.9% CER) while the participant was being decoded in real time, and over 99% accuracy offline with
+autocorrect (below 1% CER). Under my conditions:
+
+* **Raw decoding is worse than the paper's raw online number** on the harder HeldOutBlocks partition (12.8%
+  causal, 9.3% bidirectional CER) and on the easier HeldOutTrials partition for the causal model (8.2%); only the
+  bidirectional model on HeldOutTrials (4.5%, one seed) is below it.
+* **With a language model** my bidirectional model reaches 1.0% CER (about 99% accuracy; one seed, 63 sentences) on
+  HeldOutTrials and 3.9% on HeldOutBlocks, so I do **not** reproduce "over 99%" on the harder partition.
+* The numbers are not like-for-like: the paper's online figure is from different sentences recorded with the
+  real-time decoder (and a causal network); their offline result used a bigram LM over a large vocabulary plus GPT-2
+  rescoring and a differently aligned training pipeline (HMM labels, synthetic sentences, 100k batches, single-letter
+  data for normalisation). Mine trains 4,000 steps on sentences only, and my "autocorrect" is a character n-gram.
+
+![LM weight](figures/lm_weight.png)
 ![training curves](figures/training_curves.png)
 ![per-session CER](figures/per_session_cer.png)
 
 **Honest caveats**
-* One seed. Re-running the *same* config changed validation CER by about 1-1.5 points (e.g. 5.7% vs 7.1% for
-  the bidirectional model), because cuDNN GRU training is not bit-deterministic. Treat differences below ~1.5
-  CER points as noise. More seeds follow in v0.2.0.
+* Seeds matter. Re-running the *same* config changed validation CER by about 1-1.5 points, because cuDNN GRU
+  training is not bit-deterministic. HeldOutBlocks numbers use 3 seeds; HeldOutTrials uses 1 (sentences: 63).
+* Early development numbers mentioned earlier (v0.1.0) were seed 0 only; the table above supersedes them.
 * Hyper-parameters were chosen using validation data only (`results/tuning_val.csv`). Before I added the
   `final: true` gate, tuning runs also computed test metrics, and I saw the test numbers of two of them
   (the causal and bidirectional configs that became the final ones). The choice of those configs rested on
@@ -70,6 +99,10 @@ conda env create -f environment.yml      # if pip runs out of space in /tmp:  TM
 conda activate hwbci
 python scripts/download_data.py --extract            # 1.4 GB from Zenodo, checksum verified
 python scripts/train.py --config configs/base.yaml --set name=base_blocks final=true
+# language-model decoding (needs data/wikitext-103-raw-v1.zip from https://wikitext.smerity.com/)
+python scripts/build_lm.py --max-chars 150000000
+python scripts/decode_lm.py tune --names base_blocks --procs 3          # validation only
+python scripts/decode_lm.py test --names base_blocks --lm-weight 1.0 --bonus 3.0
 python scripts/summarize.py && python scripts/make_figures.py
 pytest && ruff check .                                # tests need no data
 ```
