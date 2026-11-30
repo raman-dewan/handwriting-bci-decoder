@@ -1,11 +1,19 @@
-# handwriting-bci-decoder
+![demo](figures/demo.gif)
 
-[![CI](https://github.com/raman-dewan/handwriting-bci-decoder/actions/workflows/ci.yml/badge.svg)](https://github.com/raman-dewan/handwriting-bci-decoder/actions/workflows/ci.yml)
+*A held-out test sentence replayed with the causal raw greedy decoder (no language model): neural activity
+(10 ms threshold-crossing counts, 192 channels, binned to 80 ms) beside the decoded text and the true sentence.
+The decoder makes an error here (a spurious leading "i"); the example was picked by length, not by accuracy.*
 
-Decoding attempted handwriting from motor-cortex activity into text, re-implemented in PyTorch with
-end-to-end CTC training on whole sentences. Data: Willett et al. (2021). **Status: v0.2.0** - data pipeline,
-CTC decoder, greedy decoding, character n-gram language-model beam search, comparison with the paper. Cross-day
-stability and the demo come in later releases.
+Decoding attempted handwriting from motor-cortex activity into text, re-implemented in PyTorch with end-to-end
+CTC training on whole sentences, character n-gram language-model decoding, and a cross-day stability study.
+**Status: v1.0.0.**
+
+## Motivation
+People with paralysis can lose the ability to speak or write. Willett et al. (2021) showed that a participant could
+"handwrite" in imagination and have the motor-cortex activity decoded to text far faster than with cursor-based
+typing. I wanted to rebuild such a decoder from the paper and the public data, ask how close a simple end-to-end CTC
+model gets to the paper's accuracy, and measure the practical problem for real use: neural recordings drift across
+days.
 
 ## Data (please read)
 * **Willett, F. R., Avansino, D. T., Hochberg, L. R., Henderson, J. M. & Shenoy, K. V. (2021).**
@@ -20,6 +28,20 @@ stability and the demo come in later releases.
   10 sentence sessions from 2019-05-08 to 2020-01-15, 967 sentences after the authors' exclusions.
 * The authors' code is under a Stanford non-commercial license, so **none of it is used here**; it was read only
   to confirm preprocessing facts. Everything in `src/` is written from the dataset readme and the paper.
+
+## Methods
+* **Input:** per-session / per-block z-scored 10 ms spike-count features (192 channels), Gaussian smoothing,
+  averaging over `bin_size` bins and stacking `stride` bins (80 ms model steps by default).
+* **Model:** 2-layer GRU (256 units; causal for "online-like", bidirectional for offline) -> linear -> 31 symbols +
+  CTC blank. Trained end-to-end with CTC loss on whole sentences; AdamW + one-cycle schedule; augmentation
+  (white noise, per-channel offset, random-walk drift) with a warm-up ramp.
+* **Decoding:** greedy CTC; CTC prefix beam search; beam search with a character 6-gram LM (WikiText-103) tuned on
+  validation. Raw and LM-assisted numbers are always reported separately.
+* **Metrics:** corpus-level CER/WER (periods ignored), bootstrap 95% intervals over test sentences, official
+  partitions HeldOutBlocks / HeldOutTrials.
+* **Stability:** train on the first 3 sessions, evaluate later sessions by date; compare no adaptation,
+  unlabeled session/block normalisation, and a per-day input layer recalibrated with 20 labeled sentences.
+* **Logging:** every run writes config, seed, git commit and metrics under `results/runs/<name>/`.
 
 ## What is implemented
 * `hwbci.data` loads `sentences.mat` for every session; `hwbci.normalize` offers `global`, `session`, `block` modes.
@@ -158,9 +180,31 @@ python scripts/decode_lm.py test --names base_blocks --lm-weight 1.0 --bonus 3.0
 python scripts/stability.py --seed 0                    # cross-day experiment (~2 h on a 4 GB GPU)
 bash scripts/run_ablations.sh                           # ablation runs
 python scripts/summarize.py && python scripts/make_figures.py
+python scripts/make_demo.py --name base_blocks --out figures/demo.gif
 pytest && ruff check .                                # tests need no data
 ```
 `configs/offline_bidir.yaml` is the bidirectional variant. Logs: `results/runs/<name>/`.
 
+## Project structure
+```
+src/hwbci/      data, normalize, model, training, ctc (decoding), lm, text (CER/WER), stability, synthetic
+scripts/        download_data, train, evaluate, build_lm, decode_lm, stability, summarize, make_figures, make_demo
+configs/        YAML experiment configs
+tests/          data-free tests (toy CTC, CER/WER by hand, synthetic neural data, stability)
+results/        logged runs, summary tables, stability CSVs     figures/   plots and demo.gif
+docs/LEARNING.md   plain-language notes and interview questions
+```
+
+## Limitations
+* Not like-for-like with the paper: different sentences/decoding setup, no HMM labels or synthetic sentences, far
+  shorter training, a character n-gram LM instead of their word LM + GPT-2 rescoring.
+* HeldOutTrials results are single-seed on 63 sentences; the stability study uses one seed and 7 later sessions.
+* The per-day layer was tested with only 20 labeled sentences and not tuned (to avoid tuning on test days).
+* One participant; the results say nothing about other people or about real-time use.
+* The development caveat about test numbers seen during early tuning is listed above.
+
 ## License
-MIT (code). The dataset is CC0 and is not redistributed. Author: Ramandeep Dewan.
+MIT (code). The dataset is CC0 and is not redistributed.
+
+## Author
+Ramandeep Dewan
