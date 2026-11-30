@@ -93,6 +93,58 @@ autocorrect (below 1% CER). Under my conditions:
   (`results/tuning_val.csv`: `first_try`, `tune_b`, `tune_c`). Ramping the augmentation up over the first 1500
   steps fixed it.
 
+## Cross-day stability (extension 2)
+Train on the **first 3 sentence sessions** (2019-05-08, 11-25, 12-09; bidirectional GRU, global normalisation,
+5,000 steps, seed 0), then decode every later session without further training of the main network. Greedy CER
+with bootstrap intervals over sentences; x-axis is days since the last training session (12-09).
+
+![stability](figures/stability.png)
+
+| session (days since 12-09) | none | session norm | block norm | day layer | session norm + day layer |
+|---|---|---|---|---|---|
+| 12-11 (+2) | 7.8 | 5.0 | 4.5 | 15.7 | 12.1 |
+| 12-18 (+9) | 24.3 | 14.5 | 15.6 | 36.3 | 15.5 |
+| 12-20 (+11) | 39.6 | 30.5 | 29.3 | 27.7 | 29.2 |
+| 01-06 (+28) | 61.4 | 48.4 | 46.1 | 53.2 | 42.4 |
+| 01-08 (+30) | 71.3 | 51.7 | 50.4 | 46.4 | 42.6 |
+| 01-13 (+35) | 47.2 | 37.0 | 35.7 | 39.3 | 38.9 |
+| 01-15 (+37) | 45.9 | 38.8 | 36.9 | 49.7 | 47.2 |
+| **needs labeled data from the new day?** | no | no (unlabeled test-day statistics) | no (unlabeled per-block means) | **yes, 20 sentences** | **yes, 20 sentences** |
+
+What the numbers say (single training seed, one model per variant, so differences of a few points are within
+noise; see the intervals in `results/stability/*.csv`):
+* **Drift is large.** Raw CER climbs from 7.8% two days out to 24% at nine days and 40-70% a month later. The
+  network trained on early days is not usable on later days as-is.
+* **Normalising the inputs with statistics of the new day helps consistently** (about 10-20 points at the worst
+  sessions) and needs no labels, only unlabeled neural data from that day (or block). It does not remove the drift;
+  CER is still 35-50% a month out.
+* **The per-day input layer with only 20 labeled sentences is not a reliable fix here.** It helped on some days
+  (01-08, 12-20) and hurt on others (12-11, 12-18, 01-15), and a layer of 192x192 weights fitted on 20 sentences
+  can overfit. Combined with session normalisation it was best on the two late-December/January sessions
+  (about 42%) but worse than normalisation alone on others. I did not tune the number of calibration sentences or
+  the learning rate on the later days (that would be tuning on test data), so this is a lower bound on what
+  recalibration can do, not a verdict.
+* **Caveats:** only 7 later sessions, one seed, and the 3 training sessions are themselves a small sample. The
+  non-monotonic shape (01-13 and 01-15 better than 01-08) is real in this data; I have not tried to explain it.
+  The online system in the paper was recalibrated with labeled data (and the authors' offline result trained on
+  all but held-out blocks of the same days), which is a much easier setting than this one.
+
+## Ablations (causal GRU, HeldOutBlocks, raw greedy, seed 0, test set)
+Base row is the mean of 3 seeds; other rows are single runs, so differences under about 1.5 CER points are noise.
+
+| run | bin (ms) | stride | hidden | augmentation | params | val CER % | test CER % | test WER % |
+|---|---|---|---|---|---|---|---|---|
+| base (3 seeds) | 20 | 4 | 256 | yes | 1.19 M | 9.1 | 12.8 | 43.7 |
+| bin 10 ms | 10 | 8 | 256 | yes | 1.78 M | 12.7 | 18.0 | 55.3 |
+| bin 40 ms | 40 | 2 | 256 | yes | 0.90 M | 10.6 | 14.0 | 47.0 |
+| hidden 128 | 20 | 4 | 128 | yes | 0.45 M | 11.3 | 15.1 | 51.2 |
+| hidden 512 | 20 | 4 | 512 | yes | 3.56 M | 9.7 | 13.5 | 46.0 |
+| no augmentation | 20 | 4 | 256 | no | 1.19 M | 10.4 | 13.7 | 48.8 |
+
+(All rows have the same 80 ms step after stacking.) Augmentation helps by about 1 point of CER and 5 of WER;
+the 20 ms bin is best among those tried, 10 ms is clearly worse; a 128-unit model is worse and 512 is not better
+than 256 at this training length. LM-weight ablation: see `figures/lm_weight.png` (validation).
+
 ## Reproduce
 ```bash
 conda env create -f environment.yml      # if pip runs out of space in /tmp:  TMPDIR=~/tmp conda env create ...
@@ -103,6 +155,8 @@ python scripts/train.py --config configs/base.yaml --set name=base_blocks final=
 python scripts/build_lm.py --max-chars 150000000
 python scripts/decode_lm.py tune --names base_blocks --procs 3          # validation only
 python scripts/decode_lm.py test --names base_blocks --lm-weight 1.0 --bonus 3.0
+python scripts/stability.py --seed 0                    # cross-day experiment (~2 h on a 4 GB GPU)
+bash scripts/run_ablations.sh                           # ablation runs
 python scripts/summarize.py && python scripts/make_figures.py
 pytest && ruff check .                                # tests need no data
 ```

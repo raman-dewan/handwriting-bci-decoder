@@ -1,4 +1,9 @@
 run,seed,partition,n_test,params,val_cer,test_cer,cer_95ci,test_wer,wer_95ci,commit
+abl_bin1,0,HeldOutBlocks,228,1780768,12.66,17.99,16.7-19.2,55.27,52.5-57.8,e601626
+abl_bin4,0,HeldOutBlocks,228,896032,10.64,14.03,13.0-15.2,46.98,44.2-49.8,e601626
+abl_h128,0,HeldOutBlocks,228,448032,11.31,15.08,14.1-16.1,51.24,48.8-53.8,e601626
+abl_h512,0,HeldOutBlocks,228,3561504,9.72,13.5,12.5-14.6,45.97,43.6-48.4,e601626
+abl_noaug,0,HeldOutBlocks,228,1190944,10.43,13.69,12.7-14.7,48.81,46.4-51.4,e601626
 base_blocks,0,HeldOutBlocks,228,1190944,9.33,12.68,11.7-13.8,42.48,40.0-44.9,2340fec
 base_blocks_s1,1,HeldOutBlocks,228,1190944,9.06,13.0,12.1-14.0,44.68,42.3-47.2,362639a
 base_blocks_s2,2,HeldOutBlocks,228,1190944,8.82,12.87,11.9-13.9,44.0,41.5-46.6,362639a

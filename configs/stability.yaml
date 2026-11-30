@@ -1,0 +1,17 @@
+# Bidirectional GRU (offline) used by the cross-day stability experiment (trained on the earliest sessions).
+name: stability
+hidden: 256
+layers: 2
+stride: 4              # model steps are bin_size * stride * 10 ms = 80 ms
+bin_size: 2
+smooth_sd: 2.0
+dropout: 0.2
+bidirectional: true
+steps: 5000
+batch_size: 16
+lr: 0.002
+white_sd: 0.3
+offset_sd: 0.3
+walk_sd: 0.0
+aug_warmup: 500
+seed: 0

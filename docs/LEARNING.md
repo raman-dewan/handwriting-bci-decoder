@@ -89,3 +89,29 @@ so they should not be compared with a raw decoder's accuracy.
    and lets an LM reweight hypotheses; greedy takes the single best path per step and can't use the LM.
 3. **How did you avoid tuning the LM on the test set?** I swept LM weight and insertion bonus on validation
    log-probabilities, picked one setting, saved the test log-probabilities separately, and applied the fixed setting once.
+
+## Part 3 - Cross-day stability and ablations (v0.3.0)
+
+### Why the signal drifts
+Electrodes shift slightly, neurons come and go, and the tissue responds over days. The same attempted letter
+therefore produces different firing patterns from one day to the next. A network trained on early days sees "new"
+input later, and error grows with the gap (here 8% CER at +2 days, 40-70% at +1 month).
+
+### Fixes, and what data each needs
+* **Input normalisation** subtracts the new day's (or block's) mean and rescales by its spread. It uses only
+  *unlabeled* neural data from the new day, so it needs no recalibration session with known text.
+* **A per-day input layer** is a small linear map in front of the shared network, one per day, starting as the
+  identity. Fitting it requires *labeled* sentences from that day (I used 20), so it costs the user a calibration
+  session. With only 20 sentences it was unreliable in my runs: it helped on some days and hurt on others.
+
+### Ablations
+Augmentation helped slightly; 20 ms bins beat 10 ms; 128 hidden units was worse than 256, and 512 was no better.
+Single-seed runs differ by about 1 CER point just from GPU non-determinism, so I only trust larger gaps.
+
+### Interview questions
+1. **What is non-stationarity in a BCI and how did you measure it?** The mapping from neural activity to intent
+   changes over days. I trained on the first three sessions and plotted test CER against days since training.
+2. **Which stabilisation methods need labeled data?** Per-day input layers (recalibration) do; per-session or
+   per-block normalisation does not, as it only uses unlabeled statistics of the new day.
+3. **Why be careful with the day-layer result?** It was fitted on 20 sentences with 36k weights, one seed and 7
+   test sessions, so noise and overfitting can explain the mixed outcome; I did not tune it on the test days.

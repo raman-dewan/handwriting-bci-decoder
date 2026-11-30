@@ -1,0 +1,19 @@
+{
+  "name": "abl_h512",
+  "split": "HeldOutBlocks",
+  "norm_mode": "block",
+  "seed": 0,
+  "git_commit": "e601626",
+  "n_train": 403,
+  "n_val": 99,
+  "n_test": 228,
+  "n_params": 3561504,
+  "val": {
+    "cer": 9.721677773422188,
+    "wer": 37.05220061412487
+  },
+  "test": {
+    "cer": 13.501656370310682,
+    "wer": 45.96700274977085
+  }
+}

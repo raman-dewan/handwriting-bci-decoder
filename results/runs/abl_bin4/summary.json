@@ -1,0 +1,19 @@
+{
+  "name": "abl_bin4",
+  "split": "HeldOutBlocks",
+  "norm_mode": "block",
+  "seed": 0,
+  "git_commit": "e601626",
+  "n_train": 403,
+  "n_val": 99,
+  "n_test": 228,
+  "n_params": 896032,
+  "val": {
+    "cer": 10.642885143081145,
+    "wer": 41.65813715455476
+  },
+  "test": {
+    "cer": 14.029904199122571,
+    "wer": 46.97525206232814
+  }
+}
