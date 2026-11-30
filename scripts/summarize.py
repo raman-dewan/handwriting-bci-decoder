@@ -88,3 +88,57 @@ def lm_tables() -> None:
 
 
 lm_tables()
+
+
+def ablations() -> None:
+    """Ablation table (raw greedy decoding, HeldOutBlocks, seed 0) next to the 3-seed base model."""
+    rows = []
+    for d in sorted(Path("results/runs").glob("abl_*")):
+        s, c = d / "summary.json", d / "config.yaml"
+        if not s.exists():
+            continue
+        j, cfg = json.loads(s.read_text()), yaml.safe_load(c.read_text())
+        if j.get("test") is None:
+            continue
+        rows.append(
+            {
+                "run": j["name"],
+                "bin_size": cfg["bin_size"],
+                "stride": cfg["stride"],
+                "step_ms": 10 * cfg["bin_size"] * cfg["stride"],
+                "hidden": cfg["hidden"],
+                "augmentation": "no" if cfg["white_sd"] == 0 else "yes",
+                "params": j["n_params"],
+                "val_cer": round(j["val"]["cer"], 1),
+                "test_cer": round(j["test"]["cer"], 1),
+                "test_wer": round(j["test"]["wer"], 1),
+            }
+        )
+    base = [
+        json.loads(p.read_text())
+        for p in sorted(Path("results/runs").glob("base_blocks*/summary.json"))
+    ]
+    if base:
+        rows.insert(
+            0,
+            {
+                "run": "base (mean of 3 seeds)",
+                "bin_size": 2,
+                "stride": 4,
+                "step_ms": 80,
+                "hidden": 256,
+                "augmentation": "yes",
+                "params": base[0]["n_params"],
+                "val_cer": round(sum(b["val"]["cer"] for b in base) / len(base), 1),
+                "test_cer": round(sum(b["test"]["cer"] for b in base) / len(base), 1),
+                "test_wer": round(sum(b["test"]["wer"] for b in base) / len(base), 1),
+            },
+        )
+    if rows:
+        t = pd.DataFrame(rows)
+        t.to_csv("results/ablations.csv", index=False)
+        Path("results/ablations.md").write_text(md(t))
+        print("\n" + md(t))
+
+
+ablations()

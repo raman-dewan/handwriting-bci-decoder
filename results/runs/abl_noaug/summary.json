@@ -1,0 +1,19 @@
+{
+  "name": "abl_noaug",
+  "split": "HeldOutBlocks",
+  "norm_mode": "block",
+  "seed": 0,
+  "git_commit": "e601626",
+  "n_train": 403,
+  "n_val": 99,
+  "n_test": 228,
+  "n_params": 1190944,
+  "val": {
+    "cer": 10.427283418267345,
+    "wer": 39.40634595701126
+  },
+  "test": {
+    "cer": 13.68967678395559,
+    "wer": 48.808432630614114
+  }
+}

@@ -1,0 +1,1142 @@
+[
+ {
+  "ref": "the>quick>brown>fox>jumps>over>the>lazy>dog",
+  "hyp": "the>quick>brown>fos>gjwps>over>the>lazy>acdloogin,n",
+  "session": "t5.2019.11.25"
+ },
+ {
+  "ref": "imagine>all>the>people>living>life>in>peace",
+  "hyp": ">imagine>all>the>peonle>winig>qefo>>m>peace",
+  "session": "t5.2019.11.25"
+ },
+ {
+  "ref": "ask>not>what>your>country>can>do>for>you",
+  "hyp": "ask>not>what>your>coumtry>can>doa'for>>ou",
+  "session": "t5.2019.11.25"
+ },
+ {
+  "ref": "i>heard>my>friend>is>going>into>town>today",
+  "hyp": "ril>heavd>myu>fifreend>is>going>into>town>toda>",
+  "session": "t5.2019.11.25"
+ },
+ {
+  "ref": "you>must>be>the>change>you>wish>to>see>in>the>world",
+  "hyp": "mmy>p>rkou>must>be>the>chadge>you>w>sh>to>see>in>thewont",
+  "session": "t5.2019.11.25"
+ },
+ {
+  "ref": "when>the>sunlight>strikes>raindrops>in>the>air",
+  "hyp": "when>the>sunlght>strikes>raindrops>in>the>ain",
+  "session": "t5.2019.11.25"
+ },
+ {
+  "ref": "i>like>when>you>sit>with>me>and>read>the>paper",
+  "hyp": "j>like>wher>yoe>sit>with>me>and>reerd>the>poper",
+  "session": "t5.2019.11.25"
+ },
+ {
+  "ref": "i'm>waiting>for>you>to>settle>down~",
+  "hyp": "li'm>waiting>fou>you>to>sette>doen~",
+  "session": "t5.2019.11.25"
+ },
+ {
+  "ref": "we>were>marked>for>extermination,>like>so>many>rats~",
+  "hyp": "v>were>markted>fov>eterinationg>illke>so>mamy>>iats?i",
+  "session": "t5.2019.11.25"
+ },
+ {
+  "ref": "well>they've>got>no>choice~",
+  "hyp": "vel>the>,vo>got>no>choice",
+  "session": "t5.2019.11.25"
+ },
+ {
+  "ref": "his>pot>was>in>his>hand>still,>it>preceded>him>like>the>torch>of>justice~",
+  "hyp": "his>pot>was>in>his>hand>still,>ifprocceded>inm>wlke>the>toroh>af>osticec",
+  "session": "t5.2019.11.25"
+ },
+ {
+  "ref": "because>he>had>slowed,>the>man>behind>struck>him>a>blow~",
+  "hyp": "hpeaauss>he>had>sloued,>>the>man>benind>strick>hm>a>irloe>imiee",
+  "session": "t5.2019.11.25"
+ },
+ {
+  "ref": "and>recent>events>hadn't>helped>much,>either~",
+  "hyp": "and>recent>events>hadn't>holped>muoh,>ecther~",
+  "session": "t5.2019.11.25"
+ },
+ {
+  "ref": "had>a>final>draft>been>posted?",
+  "hyp": "had>o>final>drauft>peerpostediy",
+  "session": "t5.2019.11.25"
+ },
+ {
+  "ref": "that>hurt,>especially>after>all>they>had>been>through>together~",
+  "hyp": "that>hlirt,>especisley>after>all>they>nad>poen>thhough>tocagether",
+  "session": "t5.2019.11.25"
+ },
+ {
+  "ref": "it's>quite>a>wide>brief,>actually~",
+  "hyp": "it'shyaute>a>wid>e>brei>cf,>actualllyei>iy?~",
+  "session": "t5.2019.11.25"
+ },
+ {
+  "ref": "a>vast>mirror>still>covered>the>whole>of>one>wall~",
+  "hyp": ">vast>minron>still>oovered>the>whole>of>one>wall~s",
+  "session": "t5.2019.11.25"
+ },
+ {
+  "ref": "otherwise>you>end>up>with>some>very>very>strange>results~",
+  "hyp": "otheruise>>ou>end>op>with>some>rery>uery>strahge>resulte~",
+  "session": "t5.2019.11.25"
+ },
+ {
+  "ref": "philip>put>his>finger>to>his>lips~",
+  "hyp": "philib>put>his>finger>to>his>lksuv",
+  "session": "t5.2019.11.25"
+ },
+ {
+  "ref": "the>magician>woke>up>with>a>yell>of>pain~",
+  "hyp": "the>magdoion>wolke>up>wth>a>yolt>of>pavna",
+  "session": "t5.2019.11.25"
+ },
+ {
+  "ref": "adrian>who's>responsible>for>resettlement>is>here>if>members>have>any>questions~",
+  "hyp": "adnian>whos>hesllonsible>for>reselllement>qis>here>f>members>have>am>estaons>",
+  "session": "t5.2019.11.25"
+ },
+ {
+  "ref": "yes,>we've>been>expecting>you~",
+  "hyp": "ekes,>we've>been>expecting>yout",
+  "session": "t5.2019.11.25"
+ },
+ {
+  "ref": "a>firm>therefore>becomes>a>farm~",
+  "hyp": "a>f>urm>therefore>beoomes>a>forui",
+  "session": "t5.2019.11.25"
+ },
+ {
+  "ref": "i>got>next>to>nothing>from>her,>sir~",
+  "hyp": "wi>aot>net>te>mothling>sriom>fn>>g>em",
+  "session": "t5.2019.11.25"
+ },
+ {
+  "ref": "i>mean>you're>lucky>to>get>that>one>mate,>i>mean>you>must>have>been,>caught>him>on>a>real>good>day~",
+  "hyp": "i>mean>you're>luolky>to>qet>that>ohe>mate,ylifieas>ou>miust>havebecn,acavght>iin>cr>o>rocl>gooda>dor>>v>m",
+  "session": "t5.2019.11.25"
+ },
+ {
+  "ref": "the>quick>brown>fox>jumps>over>the>lazy>dog",
+  "hyp": "ahe>quick>brown>fox>rumps>ouer>the>aw>>dogi",
+  "session": "t5.2019.11.25"
+ },
+ {
+  "ref": "imagine>all>the>people>living>life>in>peace",
+  "hyp": "imagine>all>the>poople>liing>lfe>in>peace>",
+  "session": "t5.2019.11.25"
+ },
+ {
+  "ref": "ask>not>what>your>country>can>do>for>you",
+  "hyp": "aslk>hot>what>your>country>can>do>for>ou",
+  "session": "t5.2019.11.25"
+ },
+ {
+  "ref": "i>heard>my>friend>is>going>into>town>today",
+  "hyp": "y>heard>miy>fricnd>is>goina>into>towh>todasy",
+  "session": "t5.2019.11.25"
+ },
+ {
+  "ref": "you>must>be>the>change>you>wish>to>see>in>the>world",
+  "hyp": "kou>mrst>bo>the>change>wou>wish>to>see>in>the>world",
+  "session": "t5.2019.11.25"
+ },
+ {
+  "ref": "when>the>sunlight>strikes>raindrops>in>the>air",
+  "hyp": "wen>the>sonlight>strilkes>raindrops>in>the>o>iry>",
+  "session": "t5.2019.11.25"
+ },
+ {
+  "ref": "i>like>when>you>sit>with>me>and>read>the>paper",
+  "hyp": "i>lklke>when>you>sit>wuth>m>and>read>the>bageri",
+  "session": "t5.2019.11.25"
+ },
+ {
+  "ref": "the>quick>brown>fox>jumps>over>the>lazy>dog",
+  "hyp": "the>luick>browp>fey>jumps>uren>the>lazy>doei",
+  "session": "t5.2019.12.09"
+ },
+ {
+  "ref": "imagine>all>the>people>living>life>in>peace",
+  "hyp": "imagime>all>the>people>iinimg>kfe>in>pelc",
+  "session": "t5.2019.12.09"
+ },
+ {
+  "ref": "i>heard>my>friend>is>going>into>town>today",
+  "hyp": "maa>k'ne>>irmi>icm~wi>o>j>beared>my>friend>las>oooingw>cimto>towm>teday",
+  "session": "t5.2019.12.09"
+ },
+ {
+  "ref": "you>must>be>the>change>you>wish>to>see>in>the>world",
+  "hyp": "you>mst>be>the>ciange>you>wish>to>see>pm>the>wonlde",
+  "session": "t5.2019.12.09"
+ },
+ {
+  "ref": "when>the>sunlight>strikes>raindrops>in>the>air",
+  "hyp": "when>the>sunlk>ght>stilkes>rainddrops>in>the>ain>w>",
+  "session": "t5.2019.12.09"
+ },
+ {
+  "ref": "i>like>when>you>sit>with>me>and>read>the>paper",
+  "hyp": "y>>lslke>when>you>suit>oith>me>and>read>the>>paper>",
+  "session": "t5.2019.12.09"
+ },
+ {
+  "ref": "the>quick>brown>fox>jumps>over>the>lazy>dog",
+  "hyp": "the>quick>brewn>foy>jumps>uver>the>ley>ddgii",
+  "session": "t5.2019.12.09"
+ },
+ {
+  "ref": "imagine>all>the>people>living>life>in>peace",
+  "hyp": "imagh'ne>al>the>peble>llrngellife>im>peac",
+  "session": "t5.2019.12.09"
+ },
+ {
+  "ref": "ask>not>what>your>country>can>do>for>you",
+  "hyp": "ask>mot>unat>koour>founthy>>ea>do>fuon>youu",
+  "session": "t5.2019.12.09"
+ },
+ {
+  "ref": "i>heard>my>friend>is>going>into>town>today",
+  "hyp": "i>haane>cmiy>friemd>is>gong>into>ytown>todag",
+  "session": "t5.2019.12.09"
+ },
+ {
+  "ref": "you>must>be>the>change>you>wish>to>see>in>the>world",
+  "hyp": "lkoe>must>be>the>shange>you>wish>t>see>in>the>wonld",
+  "session": "t5.2019.12.09"
+ },
+ {
+  "ref": "when>the>sunlight>strikes>raindrops>in>the>air",
+  "hyp": "when>the>sunlight>strikes>naindno>s>in>the>ainw",
+  "session": "t5.2019.12.09"
+ },
+ {
+  "ref": "i>like>when>you>sit>with>me>and>read>the>paper",
+  "hyp": "i>lke>when>you>sit>with>me>cmd>read>the>papera",
+  "session": "t5.2019.12.09"
+ },
+ {
+  "ref": "these>are>like>miniature>straws>which>suck>water>up>the>stem~",
+  "hyp": "these>ane>lhke>mimnistune>sthavs>whicb>suck>water>up>the>stemui",
+  "session": "t5.2019.12.09"
+ },
+ {
+  "ref": "this>produces>annual>rings>in>the>trunk~",
+  "hyp": "tqnlis>produces>amnuel>rings>in>the>trunki",
+  "session": "t5.2019.12.09"
+ },
+ {
+  "ref": "but>the>objects>that>physicists>study>are>still>basically>simple>objects~",
+  "hyp": "put>the>ob>ects>that>physicsts>stud>>are>still>pasicellysmple>op,>ectsunmmi",
+  "session": "t5.2019.12.09"
+ },
+ {
+  "ref": "we>reach>the>port>twenty>minutes>before>the>ferry>is>set>to>sail~",
+  "hyp": "me>heach>the>port>teenty>mkmutes>bfore>the>fenry>is>set>to>sail>iia",
+  "session": "t5.2019.12.09"
+ },
+ {
+  "ref": "at>that>moment>she>heard>rapid>footsteps~",
+  "hyp": "et>that>momtent>she>paard>napid>fcotstepsui",
+  "session": "t5.2019.12.09"
+ },
+ {
+  "ref": "if>you're>so>intent>on>keeping>the>young>alive>then>why>don't>you>ban>rock>climbing?",
+  "hyp": "ifr>you'ne>so>intent>com>kecpinguthe>yyoung>tallire>then>why>donlt>yov>ba>>reck>clmbrngku>r",
+  "session": "t5.2019.12.09"
+ },
+ {
+  "ref": "the>meat>within>was>garnished>with>herbs>and>cooked>in>a>rich>onion>sauce~",
+  "hyp": "tahe>keat>wthin>was>garnisneduith>herbs>and>codked>in>a>nicn>naon>sceiuiw",
+  "session": "t5.2019.12.09"
+ },
+ {
+  "ref": "four>of>the>coach>passengers>are>still>critically>ill~",
+  "hyp": "foun>of>the>coach>passengers>ane>stil>criticclly>ills",
+  "session": "t5.2019.12.09"
+ },
+ {
+  "ref": "with>typical>bad>grace>they>did>not>attend>the>barbecue~",
+  "hyp": "with>typical>badegrace>they>did>not>attend>the>paanbecue~>i>",
+  "session": "t5.2019.12.09"
+ },
+ {
+  "ref": "he>could>have>bailed>out,>he>was>a>stranger>in>a>strange>land,>he>owed>us>nothing~",
+  "hyp": "me>could>have>pailedout,>h>wos>a>strergenapi>a>stralge>land,>he>owe>us>nathnge>wi",
+  "session": "t5.2019.12.09"
+ },
+ {
+  "ref": "there's>a>pineapple>in>the>refrigerator~",
+  "hyp": "there'>g>a>pineapple>in>une>refrigeratonii>~",
+  "session": "t5.2019.12.09"
+ },
+ {
+  "ref": "i'll>have>to>pray>for>guidance~",
+  "hyp": "i'l>have>to>pray>fon>goidancesr",
+  "session": "t5.2019.12.09"
+ },
+ {
+  "ref": "it>would>be>criminal>not>to>get>him>proper>attention~",
+  "hyp": "it>weuld>be>criminal>nat>to>get>hin>proper>attentionu",
+  "session": "t5.2019.12.09"
+ },
+ {
+  "ref": "you>know>that>was>a>brand>new>passport?",
+  "hyp": "ou>knew>>that>was>a>brand>maw>passport'ii?",
+  "session": "t5.2019.12.09"
+ },
+ {
+  "ref": "the>scene>was>all>set>for>a>pitched>battle~",
+  "hyp": "lhe>scene>was>al>set>for>a>pitched>batte>i",
+  "session": "t5.2019.12.09"
+ },
+ {
+  "ref": "he>hesitated>for>a>moment>before>replying~",
+  "hyp": "he>hestated>fon>a>momert>before>peplynguiii",
+  "session": "t5.2019.12.09"
+ },
+ {
+  "ref": "is>that>standard>operating>procedure?",
+  "hyp": "is>that>standard>operating>sphocedurez?",
+  "session": "t5.2019.12.09"
+ },
+ {
+  "ref": "the>aim>was>to>build>a>classic>bike~",
+  "hyp": "ahe>acim>was>to>build>ca>classic>bilke~",
+  "session": "t5.2019.12.09"
+ },
+ {
+  "ref": "if>they're>playing>another>slow>tune,>i'd>like>to>dance~",
+  "hyp": "if>they>replaying>anothen>slow>tune'>i'd>lkike>to>dancei",
+  "session": "t5.2019.12.09"
+ },
+ {
+  "ref": "he>cast>a>furtive>glance>to>left>and>to>right~",
+  "hyp": ">me>cast>a>funtive>glawse>to>left>omd>to>roghteae",
+  "session": "t5.2019.12.09"
+ },
+ {
+  "ref": "the>quick>brown>fox>jumps>over>the>lazy>dog",
+  "hyp": "the>quick>brown>fo>jumps>over>the>lazy>dog~",
+  "session": "t5.2019.12.11"
+ },
+ {
+  "ref": "imagine>all>the>people>living>life>in>peace",
+  "hyp": "iagine>all>the>people>living>hfe>in>peacei",
+  "session": "t5.2019.12.11"
+ },
+ {
+  "ref": "ask>not>what>your>country>can>do>for>you",
+  "hyp": "aslk>not>what>your>country>enan>do>for>youi",
+  "session": "t5.2019.12.11"
+ },
+ {
+  "ref": "i>heard>my>friend>is>going>into>town>today",
+  "hyp": "i>heard>my>frierd>is>going>into>toen>tod>y>om?,,eai>oe~",
+  "session": "t5.2019.12.11"
+ },
+ {
+  "ref": "you>must>be>the>change>you>wish>to>see>in>the>world",
+  "hyp": "lkow>must>b>the>cnange>you>wich>to>see>in>the>wordiy~",
+  "session": "t5.2019.12.11"
+ },
+ {
+  "ref": "when>the>sunlight>strikes>raindrops>in>the>air",
+  "hyp": "when>the>sunlignt>strikeo>raindrops>in>the>air>oa",
+  "session": "t5.2019.12.11"
+ },
+ {
+  "ref": "i>like>when>you>sit>with>me>and>read>the>paper",
+  "hyp": "l>l'ke>when>you>sit>with>me>and>read>the>paperi>",
+  "session": "t5.2019.12.11"
+ },
+ {
+  "ref": "he>fumbled>in>the>pocket>of>his>jacket>with>stiff>frozen>fingers~",
+  "hyp": "he>fumbled>in>thea>poezet>of>his>iaket>wirth>steaf>frowan>fingers~",
+  "session": "t5.2019.12.11"
+ },
+ {
+  "ref": "she>is>proud>and>wise>and>speaks>with>authority>of>many>things~",
+  "hyp": "she>is>proud>and>wise>and>cpeaks>witn>aauthority>cf>man>>things",
+  "session": "t5.2019.12.11"
+ },
+ {
+  "ref": "and>you>must>remember>that>this>aunt>of>mine>is>a>much>respected>figure>in>the>community~",
+  "hyp": "ard>you>must>remember>that>this>aunt>cf>mire>ws>a>much>respeted>feure>rin>the>communityo",
+  "session": "t5.2019.12.11"
+ },
+ {
+  "ref": "thrown>in>nuts>and>carrots>and>blend~",
+  "hyp": ">liwtalrown>in>nuts>and>carrots>ard>blead~i",
+  "session": "t5.2019.12.11"
+ },
+ {
+  "ref": "rex>removed>the>crocodile>clips>and>disconnected>the>car>battery~",
+  "hyp": "rek>removed>the>crocodile>clps>and>disconnectred>the>car>batery~",
+  "session": "t5.2019.12.11"
+ },
+ {
+  "ref": "soon>the>baskets>were>unpacked~",
+  "hyp": "soon>the>baskets>wene>unbackedios",
+  "session": "t5.2019.12.11"
+ },
+ {
+  "ref": "would>you>like>me>to>make>you>some>eggs>and>bacon?",
+  "hyp": "wouldnyou>hke>me>to>make>you>some>eggs>ad>bacon>",
+  "session": "t5.2019.12.11"
+ },
+ {
+  "ref": "with>the>pipe>drained,>you>can>attempt>a>repair~",
+  "hyp": "wth>the>pipe>draincad,>cou>can>attempt>a>repaen~",
+  "session": "t5.2019.12.11"
+ },
+ {
+  "ref": "it>was>almost>like>turning>the>clock>back>a>couple>of>centuries~",
+  "hyp": "it>was>alost>like>turning>the>cook>bak>a>couple>of>centuriesue",
+  "session": "t5.2019.12.11"
+ },
+ {
+  "ref": "her>new>coat>was>now>firmly>wrapped>round>her>as>she>waited>for>her>meal~",
+  "hyp": "nher>new>ccat>was>now>ciny>wrepped>round>her>as>she>wavaed>cor>han>meal~i",
+  "session": "t5.2019.12.11"
+ },
+ {
+  "ref": "the>farmer>took>off>his>cap>and>wiped>his>brow~",
+  "hyp": "the>farmyer>took>off>his>cap>and>wiped>his>bown~",
+  "session": "t5.2019.12.11"
+ },
+ {
+  "ref": "a>thicker>shell>presumably>protects>the>snail>better~",
+  "hyp": "a>thiclker>shekl>presumably>bretects>the>srai>better~",
+  "session": "t5.2019.12.11"
+ },
+ {
+  "ref": "are>the>miscreants>aware>that>they>are>guilty>of>trespass>and>criminal>damage?",
+  "hyp": "etre>the>miiseneantg>awere>that>they>ave>qulity>ef>trespaso>oined>crimina>dehage>i>",
+  "session": "t5.2019.12.11"
+ },
+ {
+  "ref": "the>nervous>system>is>becoming>exhausted~",
+  "hyp": "the>narvous>systemi>is>becaming>ewhavsted>",
+  "session": "t5.2019.12.11"
+ },
+ {
+  "ref": "the>ruby>in>her>belly>button>stayed>put~",
+  "hyp": "the>ruby>in>er>belyruon>staxed>put~",
+  "session": "t5.2019.12.11"
+ },
+ {
+  "ref": "there>are>hazards>associated>with>sharp>equipment~",
+  "hyp": "the'e>are>haards>asociated>oith>sharp>equipment>p",
+  "session": "t5.2019.12.11"
+ },
+ {
+  "ref": "he>dashed,>without>a>lamp>to>light>his>way~",
+  "hyp": "he>dosnecd,>without>a>lanfp>to>isht>his>wayo",
+  "session": "t5.2019.12.11"
+ },
+ {
+  "ref": "i>still>recognize>that>poem>as>being>utterly>my>own~",
+  "hyp": "istil>hecogrize>that>poem>as>being>utteriy>my>ouna",
+  "session": "t5.2019.12.11"
+ },
+ {
+  "ref": "the>chief>inspector>kicked>off>her>shoes>and>poured>a>slug>of>single>malt>whisky~",
+  "hyp": "the>chie>inspeator>kicked>off>her>shoes>ared>doured>a>slug>of>sing>e>met>whii>sec",
+  "session": "t5.2019.12.11"
+ },
+ {
+  "ref": "the>quick>brown>fox>jumps>over>the>lazy>dog",
+  "hyp": "the>quick>brown>fox>jumps>over>the>awy>dog",
+  "session": "t5.2019.12.11"
+ },
+ {
+  "ref": "imagine>all>the>people>living>life>in>peace",
+  "hyp": "imgglne>c>the>peope>hining>kfe>in>peaca",
+  "session": "t5.2019.12.11"
+ },
+ {
+  "ref": "ask>not>what>your>country>can>do>for>you",
+  "hyp": "esk>not>whet>youn>country>ca>do>far>you",
+  "session": "t5.2019.12.11"
+ },
+ {
+  "ref": "i>heard>my>friend>is>going>into>town>today",
+  "hyp": "i>heard>my>srierd>is>going>into>ttown>today~?",
+  "session": "t5.2019.12.11"
+ },
+ {
+  "ref": "when>the>sunlight>strikes>raindrops>in>the>air",
+  "hyp": "whon>the>sunlight>strikeo>taindraps>in>the>air~",
+  "session": "t5.2019.12.11"
+ },
+ {
+  "ref": "i>like>when>you>sit>with>me>and>read>the>paper",
+  "hyp": "i>lkiyse>whev>you>sit>with>me>anduread>the>paper",
+  "session": "t5.2019.12.11"
+ },
+ {
+  "ref": "the>quick>brown>fox>jumps>over>the>lazy>dog",
+  "hyp": "imihc>quick>brown>fox>jumps>over>the>lazy>dcgii",
+  "session": "t5.2019.12.18"
+ },
+ {
+  "ref": "imagine>all>the>people>living>life>in>peace",
+  "hyp": "ilagins>all>the>people>living>ife>in>peace",
+  "session": "t5.2019.12.18"
+ },
+ {
+  "ref": "ask>not>what>your>country>can>do>for>you",
+  "hyp": "ousk>not>what>your>country>ca>dofer>youm",
+  "session": "t5.2019.12.18"
+ },
+ {
+  "ref": "i>heard>my>friend>is>going>into>town>today",
+  "hyp": "i>heard>my>frierd>is>going>into>touh>todey~",
+  "session": "t5.2019.12.18"
+ },
+ {
+  "ref": "you>must>be>the>change>you>wish>to>see>in>the>world",
+  "hyp": "you>must>be>the>change>you>wish>to>see>in>the>world",
+  "session": "t5.2019.12.18"
+ },
+ {
+  "ref": "when>the>sunlight>strikes>raindrops>in>the>air",
+  "hyp": "whe>the>sunlight>strikes>raindops>in>te>air~",
+  "session": "t5.2019.12.18"
+ },
+ {
+  "ref": "i>like>when>you>sit>with>me>and>read>the>paper",
+  "hyp": "il>lkilke>when>you>sit>with>me>ard>read>to>paper~",
+  "session": "t5.2019.12.18"
+ },
+ {
+  "ref": "quiet,>secluded>places>often>attract>ghost>stories~",
+  "hyp": "quiet,>fecluded>places>oftel>attract>ghost>storiesu",
+  "session": "t5.2019.12.18"
+ },
+ {
+  "ref": "lean>times>were>getting>leaner~",
+  "hyp": "yean>times>were>getting>aaner~",
+  "session": "t5.2019.12.18"
+ },
+ {
+  "ref": "this>sunny>yellow>room>is>instantly>cheering~",
+  "hyp": "ahis>sunhy>yalow>room>is>instantly>cheering~",
+  "session": "t5.2019.12.18"
+ },
+ {
+  "ref": "strawberry>plants>should>be>on>sale>next>month~",
+  "hyp": "strawberry>plants>should>be>oh>sale>next>mon>h~",
+  "session": "t5.2019.12.18"
+ },
+ {
+  "ref": "he>reckons>his>success>on>the>field>depends>on>learning>the>lingo~",
+  "hyp": "he>reclkons>hlis>success>on>the>fielddepends>oh>learning>the>llingo~m~",
+  "session": "t5.2019.12.18"
+ },
+ {
+  "ref": "he>required>a>minimum>of>fifty>yards>for>safety~",
+  "hyp": "pe>requlined>a>minimul>of>fifty>yards>for>safetyug",
+  "session": "t5.2019.12.18"
+ },
+ {
+  "ref": "the>blade>snapped>open>with>a>soft>click~",
+  "hyp": "the>blade>srapped>oper>with>u>soft>click~~",
+  "session": "t5.2019.12.18"
+ },
+ {
+  "ref": "he>promised>to>forward>my>mail>and>wished>me>luck~",
+  "hyp": "he>phomised>to>farward>mymeil>and>wished>mesuck~",
+  "session": "t5.2019.12.18"
+ },
+ {
+  "ref": "there>were>dozens,>but>in>essence>they>boiled>down>to>only>one~",
+  "hyp": "thehe>were>dozsns,>bot>in>essence>they>boiled>down>to>only>ohee>ww",
+  "session": "t5.2019.12.18"
+ },
+ {
+  "ref": "i>tried>to>reason>but>succeeded>only>in>further>ruffling>her>feathers~",
+  "hyp": "j>tried>to>eason>bot>sucoeeded>only>in>further>ruffl'ng>har>feathers~>in>ike?i>xiyam>mia?",
+  "session": "t5.2019.12.18"
+ },
+ {
+  "ref": "each>file>has>a>unique>name>by>which>it>is>accessed~",
+  "hyp": "each>file>hes>a>uniqus>name>by>which>it>yis>accessed~wk",
+  "session": "t5.2019.12.18"
+ },
+ {
+  "ref": "if>there>is>any>sign>of>cracking>during>operation>we>are>ready~",
+  "hyp": "pf>there>is>ary>s>igw>of>eracking>during>operation>we>are>neadyam",
+  "session": "t5.2019.12.18"
+ },
+ {
+  "ref": "can>you>make>the>blind>see?",
+  "hyp": "can>youllmake>the>bllno>cesf",
+  "session": "t5.2019.12.18"
+ },
+ {
+  "ref": "her>whole>life>had>been>directed>towards>this>one>task~",
+  "hyp": "her>whole>lkfe>>had>becn>dinected>towards>this>one>task~>",
+  "session": "t5.2019.12.18"
+ },
+ {
+  "ref": "ace>was>getting>bored>with>her>laser>duel~",
+  "hyp": "ace>wos>getting>ybored>with>her>ylasen>duelwmw",
+  "session": "t5.2019.12.18"
+ },
+ {
+  "ref": "seems>to>me>you>could>grab>him>and>save>the>dough~",
+  "hyp": "ceems>to>me>you>could>grab>him>and>save>the>doughi>ioi",
+  "session": "t5.2019.12.18"
+ },
+ {
+  "ref": "although>speech>is>immediate>and>flexible,>it>lacks>permanence~",
+  "hyp": "o>lthough>speech>is>immediete>ard>fleyible,>it>cacks>permanevaevi>",
+  "session": "t5.2019.12.18"
+ },
+ {
+  "ref": "she>silenced>him>before>he>could>speak,>shaking>her>head>and>putting>her>finger>before>her>lips~",
+  "hyp": "nahe>s>ileroed>him>before>e>could>speak,>shekirg>her>haad>ored>puttig>har>finger>bafore>er>lkipsiu>i",
+  "session": "t5.2019.12.18"
+ },
+ {
+  "ref": "when>were>you>pregnant?",
+  "hyp": "w>nen>uere>you>pregrar>lwin>",
+  "session": "t5.2019.12.18"
+ },
+ {
+  "ref": "a>few>minutes>after>eight,>as>they>watched,>a>black>flag>moved>slowly>up>the>post~",
+  "hyp": "oc>>fowl>minutes>after>e,ight,>as>they>watched,>a>black>flag>ymeved>slowly>up>the>postia",
+  "session": "t5.2019.12.18"
+ },
+ {
+  "ref": "the>quick>brown>fox>jumps>over>the>lazy>dog",
+  "hyp": "the>auick>proun>fox>pumgps>over>te>lozy>dog",
+  "session": "t5.2019.12.18"
+ },
+ {
+  "ref": "imagine>all>the>people>living>life>in>peace",
+  "hyp": "imagins>all>the>people>living>life>in>peace",
+  "session": "t5.2019.12.18"
+ },
+ {
+  "ref": "ask>not>what>your>country>can>do>for>you",
+  "hyp": "sk>not>what>your>country>car>do>for>you",
+  "session": "t5.2019.12.18"
+ },
+ {
+  "ref": "i>heard>my>friend>is>going>into>town>today",
+  "hyp": "i>head>my>frierd>is>going>into>town>todayg",
+  "session": "t5.2019.12.18"
+ },
+ {
+  "ref": "you>must>be>the>change>you>wish>to>see>in>the>world",
+  "hyp": "you>must>be>the>charge>you>wish>to>sec>in>the>worde>",
+  "session": "t5.2019.12.18"
+ },
+ {
+  "ref": "when>the>sunlight>strikes>raindrops>in>the>air",
+  "hyp": "whe>the>qulight>strikes>raindreps>in>the>air>b",
+  "session": "t5.2019.12.18"
+ },
+ {
+  "ref": "i>like>when>you>sit>with>me>and>read>the>paper",
+  "hyp": "ilike>when>you>sit>with>me>ard>nead>thc>paher>",
+  "session": "t5.2019.12.18"
+ },
+ {
+  "ref": "the>quick>brown>fox>jumps>over>the>lazy>dog",
+  "hyp": "the>qunick>brown>foy>imps>ouer>the>lazy>dogna>~",
+  "session": "t5.2019.12.20"
+ },
+ {
+  "ref": "imagine>all>the>people>living>life>in>peace",
+  "hyp": "imag,ine>all>the>peaple>lliving>lise>in>peacemm>iai",
+  "session": "t5.2019.12.20"
+ },
+ {
+  "ref": "ask>not>what>your>country>can>do>for>you",
+  "hyp": "ask>not>what>your>country>car>do>for>youer",
+  "session": "t5.2019.12.20"
+ },
+ {
+  "ref": "i>heard>my>friend>is>going>into>town>today",
+  "hyp": "i>heard>my>frierd>is>going>into>town>today>m",
+  "session": "t5.2019.12.20"
+ },
+ {
+  "ref": "you>must>be>the>change>you>wish>to>see>in>the>world",
+  "hyp": "you>must>be>the>change>you>wish>to>sse>in>tha>warldw",
+  "session": "t5.2019.12.20"
+ },
+ {
+  "ref": "when>the>sunlight>strikes>raindrops>in>the>air",
+  "hyp": "hhe>>the>surlight>strikes>raindope>in>the>anrwi",
+  "session": "t5.2019.12.20"
+ },
+ {
+  "ref": "i>like>when>you>sit>with>me>and>read>the>paper",
+  "hyp": "ilike>wher>you>sit>with>me>srodread>the>paperim>~",
+  "session": "t5.2019.12.20"
+ },
+ {
+  "ref": "infected>adults>develop>a>cough>and>their>skin>and>ears>turn>blue~",
+  "hyp": "infested>adults>develap>a>cough>and>their>skin>avd>ears>turn>bloci>",
+  "session": "t5.2019.12.20"
+ },
+ {
+  "ref": "i>interrupted,>unable>to>keep>silent~",
+  "hyp": "itinterupted,>ureble>to>keep>silertuiioeifi",
+  "session": "t5.2019.12.20"
+ },
+ {
+  "ref": "i>dumped>the>tools>in>the>hut~",
+  "hyp": "i>doiped>the>tocls>in>the>hutu>",
+  "session": "t5.2019.12.20"
+ },
+ {
+  "ref": "within>thirty>seconds>the>army>had>landed~",
+  "hyp": "within>thirty>seconds>the>archy>had>landed",
+  "session": "t5.2019.12.20"
+ },
+ {
+  "ref": "that's>when>i>threw>up>on>the>carpet~",
+  "hyp": "thet's>whe>l>i>threw>up>r>the>aarpete>",
+  "session": "t5.2019.12.20"
+ },
+ {
+  "ref": "he>didn't>want>to>rub>salt>into>her>wounds~",
+  "hyp": "he>didnt>wnt>to>rub>salt>into>her>wounds>",
+  "session": "t5.2019.12.20"
+ },
+ {
+  "ref": "shouting>and>swearing,>i>yelled>for>an>epidural~",
+  "hyp": "shouting>cnd>swearing,>i>ycled>for>>an>epidurol>ye",
+  "session": "t5.2019.12.20"
+ },
+ {
+  "ref": "you>wish>to>purchase>something?",
+  "hyp": "you>wish>to>purcnase>comethinsilw",
+  "session": "t5.2019.12.20"
+ },
+ {
+  "ref": "lowell>felt>like>a>soldier>on>a>battlefield,>stripped>of>ammunition~",
+  "hyp": "owell>felt>like>a>solodier>r>w>battlefield,>stripped>cf>ammunition>i",
+  "session": "t5.2019.12.20"
+ },
+ {
+  "ref": "there>are>only>one>or>two>minor>casualties~",
+  "hyp": "thera>are>only>care>or>two>minar>casucltiesui>iiiwwwwhim>>a",
+  "session": "t5.2019.12.20"
+ },
+ {
+  "ref": "he>slipped>out>and>went>to>his>tent,>got>his>revolver,>and>emptied>it>in>the>direction>of>woolley's>tent~",
+  "hyp": "he>sipped>out>ano>wevt>to>his>tert>got>his>revolver,>and>emptied>it>in>the>direotior>cfwoolleys>tetam",
+  "session": "t5.2019.12.20"
+ },
+ {
+  "ref": "the>people>are>very>frightened,>and>only>the>bravest>man>will>cross>the>moor>at>night~",
+  "hyp": "uhe>people>are>very>frightereo,>ard>onlk>the>brauest>mar>wil>cross>the>mocr>ot>right>",
+  "session": "t5.2019.12.20"
+ },
+ {
+  "ref": "her>words>were>barely>audible,>so>light>that>they>threatened>to>float>away>on>the>breeze~",
+  "hyp": "her>words>were>hanely>audible,>so>lisht>thst>the,>threatered>toftoctcvay>cn>the>bree>eo",
+  "session": "t5.2019.12.20"
+ },
+ {
+  "ref": "his>orders>were>quite>specific~",
+  "hyp": "his>orderf>ware>auite>specifico",
+  "session": "t5.2019.12.20"
+ },
+ {
+  "ref": "they>feed>some>material>through>the>printer~",
+  "hyp": "heay>feed>some>material>throufh>the>printcrw~mmmi~",
+  "session": "t5.2019.12.20"
+ },
+ {
+  "ref": "if>you>concentrate>on>maintaining>the>correct>heading>your>feet>will>look>after>themselves~",
+  "hyp": ">if>you>concertrate>on>maintaining>the>correct>hcading>our>foet>wii>lookofter>thereclesi>vi>i~p",
+  "session": "t5.2019.12.20"
+ },
+ {
+  "ref": "i'm>cooking>vegetable>curry>for>them~",
+  "hyp": "i'm>coeking>regeteble>curry>for>them>m",
+  "session": "t5.2019.12.20"
+ },
+ {
+  "ref": "the>energetic>reader>is>invited>to>supply>the>details~",
+  "hyp": "the>erergetic>reader>is>inuited>to>suppli>the>detailse",
+  "session": "t5.2019.12.20"
+ },
+ {
+  "ref": "but>i>have>never>seen>such>a>total>lack>of>staff>discipline>in>my>entire>career>in>the>hotel>business~",
+  "hyp": "put>>hawe>rever>seer>such>a>totel>lack>cf>staff>diseipllire>in>my>crtine>carer>in>the>hoteel>busincss~wikm",
+  "session": "t5.2019.12.20"
+ },
+ {
+  "ref": "a>wounded>elephant>is>a>dangerous>elephant~",
+  "hyp": "a>wouneded>elcphart>is>a>dargercus>elephartiii",
+  "session": "t5.2019.12.20"
+ },
+ {
+  "ref": "the>quick>brown>fox>jumps>over>the>lazy>dog",
+  "hyp": "the>quick>brown>fox>siumps>oue>the>lazy>odog>",
+  "session": "t5.2019.12.20"
+ },
+ {
+  "ref": "imagine>all>the>people>living>life>in>peace",
+  "hyp": "imegine>oll>te>peopt>living>fe>in>peace",
+  "session": "t5.2019.12.20"
+ },
+ {
+  "ref": "ask>not>what>your>country>can>do>for>you",
+  "hyp": "yse>not>what>your>courty>cr>do>fer>you",
+  "session": "t5.2019.12.20"
+ },
+ {
+  "ref": "i>heard>my>friend>is>going>into>town>today",
+  "hyp": "ilheand>my>frierd>is>going>into>town>todeyi",
+  "session": "t5.2019.12.20"
+ },
+ {
+  "ref": "you>must>be>the>change>you>wish>to>see>in>the>world",
+  "hyp": "you>mst>be>the>charge>yuu>wish>te>ses>n>the>worloi",
+  "session": "t5.2019.12.20"
+ },
+ {
+  "ref": "when>the>sunlight>strikes>raindrops>in>the>air",
+  "hyp": "wher>the>srlish>>sthikes>randrops>in>the>air",
+  "session": "t5.2019.12.20"
+ },
+ {
+  "ref": "i>like>when>you>sit>with>me>and>read>the>paper",
+  "hyp": "mix>i>lilke>whe>oou>crit>weith>me>and>vead>twe>pepep",
+  "session": "t5.2019.12.20"
+ },
+ {
+  "ref": "imagine>all>the>people>living>life>in>peace",
+  "hyp": "imaghe>a>l>the>peaple>oivig>life>in>pease",
+  "session": "t5.2020.01.06"
+ },
+ {
+  "ref": "ask>not>what>your>country>can>do>for>you",
+  "hyp": "ase>at>wnet>yavn>cautry>caldo>for>ya",
+  "session": "t5.2020.01.06"
+ },
+ {
+  "ref": "i>heard>my>friend>is>going>into>town>today",
+  "hyp": "i>heand>iy>friend>is>going>into>town>toda>",
+  "session": "t5.2020.01.06"
+ },
+ {
+  "ref": "you>must>be>the>change>you>wish>to>see>in>the>world",
+  "hyp": "yau>must>be>the>hange>you>wish>to>fes>ch>the>worldi>",
+  "session": "t5.2020.01.06"
+ },
+ {
+  "ref": "when>the>sunlight>strikes>raindrops>in>the>air",
+  "hyp": "whe>the>sunllig>t>strikes>naindeps>cin>the>ain",
+  "session": "t5.2020.01.06"
+ },
+ {
+  "ref": "i>like>when>you>sit>with>me>and>read>the>paper",
+  "hyp": "i>lilke>when>you>st>with>ne>ond>nead>the>paper>",
+  "session": "t5.2020.01.06"
+ },
+ {
+  "ref": "earnings>per>share>for>the>quarter>were>negligible~",
+  "hyp": "ecrrings>per>shee>or>te>qorter>wee>acslfibe~ee>",
+  "session": "t5.2020.01.06"
+ },
+ {
+  "ref": "he>was>fourteen>then,>thin>and>very>dark,>with>the>intensity>of>adolescence~",
+  "hyp": "hs>was>fourtee>te,thin>and>vevy>dary,>ath>te>intesityaf>adolescencedi~",
+  "session": "t5.2020.01.06"
+ },
+ {
+  "ref": "he>preferred>messing>around>with>wires>and>bolts>and>things~",
+  "hyp": "he>prfemed>messins>aavnd>wth>wines>ald>bolts>ard>thhfsui>ay",
+  "session": "t5.2020.01.06"
+ },
+ {
+  "ref": "the>other>battalions>were>infected>by>the>panic>and>also>fled~",
+  "hyp": "the>ather>bettalions>wers>fected>hythe>no>ic>an>d>alsa>fed~",
+  "session": "t5.2020.01.06"
+ },
+ {
+  "ref": "and>i'm>particularly>immune>to>crocodile>tears~",
+  "hyp": "e>d>'niparticamylimhue>to>crocadle>teanssn~",
+  "session": "t5.2020.01.06"
+ },
+ {
+  "ref": "the>access>door>was>somewhere>in>that>square~",
+  "hyp": "ahe>aacess>woor>wes>smewhere>in>that>squcneviiwa>",
+  "session": "t5.2020.01.06"
+ },
+ {
+  "ref": "in>the>world>that>he>created,>there>were>no>wars,>no>political>disputes,>no>dangers~",
+  "hyp": "in>the>woro>that>he>ereat>d,>tere>were>no>wans,>e>pltica>>dasputes,>no>dagens>ie>~",
+  "session": "t5.2020.01.06"
+ },
+ {
+  "ref": "who's>liable>to>pay>the>funeral>expenses?",
+  "hyp": "he's>habe>to>pay>the>funeraheypeges>a",
+  "session": "t5.2020.01.06"
+ },
+ {
+  "ref": "this>time>cheering>broke>out>in>the>ranks~",
+  "hyp": "this>tine>chacng>hroke>ort>ch>ths>uankshiiu~",
+  "session": "t5.2020.01.06"
+ },
+ {
+  "ref": "did>you>win>your>hat>trick?",
+  "hyp": "did>you>ein>yavn>het>trick",
+  "session": "t5.2020.01.06"
+ },
+ {
+  "ref": "this>tale>he>was>telling>was>surely>a>lie~",
+  "hyp": "this>tals>he>was>telling>was>surey>a>he~",
+  "session": "t5.2020.01.06"
+ },
+ {
+  "ref": "and>she>marched>off>without>looking>back~",
+  "hyp": "eacd>she>marched>cffutheutt>loakrvng>baslku",
+  "session": "t5.2020.01.06"
+ },
+ {
+  "ref": "it>was>obvious>that>she>was>very>upset>and>alarmed~",
+  "hyp": "it>was>cbious>thet>she>was>harm>yeqt>and>alamdniiie~~",
+  "session": "t5.2020.01.06"
+ },
+ {
+  "ref": "has>the>furniture>been>in>store>for>very>long?",
+  "hyp": "hes>the>furnite>heer>in>store>for>wery>ong>mai?",
+  "session": "t5.2020.01.06"
+ },
+ {
+  "ref": "now>the>colonial>era>has>gone,>at>least>in>name,>but>things>haven't>changed~",
+  "hyp": "hou>the>oolonianera>hes>fons,>oat>tast>in>naws>botthinge>haustyehalsdniwmiici~",
+  "session": "t5.2020.01.06"
+ },
+ {
+  "ref": "the>countryside>here>was>so>different>from>her>native>dales>and>moors~",
+  "hyp": "the>countryside>here>was>so>diffevet>fon>hen>natve>dales>anddonsoiuaw>k>isli",
+  "session": "t5.2020.01.06"
+ },
+ {
+  "ref": "he>walked>briskly>to>the>door>then>halted~",
+  "hyp": "he>wakkeed>brislkly>to>the>docr>then>helede>'",
+  "session": "t5.2020.01.06"
+ },
+ {
+  "ref": "for>two>long>years>i>lived>the>life>of>a>slave~",
+  "hyp": "foh>two>erg>oars>i>lined>the>life>cfa>seven",
+  "session": "t5.2020.01.06"
+ },
+ {
+  "ref": "imagine>all>the>people>living>life>in>peace",
+  "hyp": "imegine>all>tha>neople>hring>life>in>peacei",
+  "session": "t5.2020.01.06"
+ },
+ {
+  "ref": "ask>not>what>your>country>can>do>for>you",
+  "hyp": "ssk>net>what>yomr>countiy>h>da>for>yovuni",
+  "session": "t5.2020.01.06"
+ },
+ {
+  "ref": "i>heard>my>friend>is>going>into>town>today",
+  "hyp": "yi>heand>nyefrieru>is>goirg>irfo>tovn>todayai",
+  "session": "t5.2020.01.06"
+ },
+ {
+  "ref": "you>must>be>the>change>you>wish>to>see>in>the>world",
+  "hyp": "yoivost>be>te>change>yo>wish>to>ses>ir>the>warlodwmcn",
+  "session": "t5.2020.01.06"
+ },
+ {
+  "ref": "when>the>sunlight>strikes>raindrops>in>the>air",
+  "hyp": "whe>the>sehig>tstr'iokes>rairdope>in>toe>airni",
+  "session": "t5.2020.01.06"
+ },
+ {
+  "ref": "i>like>when>you>sit>with>me>and>read>the>paper",
+  "hyp": "illike>>hen>you>sit>witlne>andveao>the>pepeiid",
+  "session": "t5.2020.01.06"
+ },
+ {
+  "ref": "the>quick>brown>fox>jumps>over>the>lazy>dog",
+  "hyp": "he>quick>bnrwn>fuy>blmps>oven>tu>lazy>dog",
+  "session": "t5.2020.01.08"
+ },
+ {
+  "ref": "imagine>all>the>people>living>life>in>peace",
+  "hyp": ">imagline>ah>the>pcopls>luring>life>in>peaceaz>m",
+  "session": "t5.2020.01.08"
+ },
+ {
+  "ref": "ask>not>what>your>country>can>do>for>you",
+  "hyp": "ask>rot>what>yorr>ountry>can>do>fan>yauwi",
+  "session": "t5.2020.01.08"
+ },
+ {
+  "ref": "you>must>be>the>change>you>wish>to>see>in>the>world",
+  "hyp": "you>must>be>tha>sharge>you>wish>to>fee>in>tw>warldw>",
+  "session": "t5.2020.01.08"
+ },
+ {
+  "ref": "when>the>sunlight>strikes>raindrops>in>the>air",
+  "hyp": "wher>the>sw>ig>t>strikes>raindrups>in>th>ar>",
+  "session": "t5.2020.01.08"
+ },
+ {
+  "ref": "i>like>when>you>sit>with>me>and>read>the>paper",
+  "hyp": "i>like>when>you>sit>witr>ma>and>roc>>the>paperewi",
+  "session": "t5.2020.01.08"
+ },
+ {
+  "ref": "the>water>was>ruining>his>leather>jacket~",
+  "hyp": "the>watr>was>ruin>ing>his>loat>er>qocolketi",
+  "session": "t5.2020.01.08"
+ },
+ {
+  "ref": "the>victims>lay>dead>in>the>apartment~",
+  "hyp": "he>ictims>lay>dead>in>the>apertmerte",
+  "session": "t5.2020.01.08"
+ },
+ {
+  "ref": "newman>held>the>automatic>in>the>palm>of>his>hand~",
+  "hyp": "pewman>held>the>automatie>in>the>palw>os>fnas>handmxne>>",
+  "session": "t5.2020.01.08"
+ },
+ {
+  "ref": "you>could>both>stay>on>in>your>respective>jobs~",
+  "hyp": "you>aould>both>stay>n>in>yjvv>respecti>e>jobs~v",
+  "session": "t5.2020.01.08"
+ },
+ {
+  "ref": "celia>constantly>refers>to>her>mother's>drowning>accident~",
+  "hyp": "ceia>constant>y>rafers>to>fr>mothers>droenins>acsident>",
+  "session": "t5.2020.01.08"
+ },
+ {
+  "ref": "which>market>segments>in>each>country>will>be>selected?",
+  "hyp": "ohich>market>ses>erts>in>each>country>wil>be>saleted>i",
+  "session": "t5.2020.01.08"
+ },
+ {
+  "ref": "there's>a>veto>across>the>board>on>any>increase~",
+  "hyp": "here's>a>weto>acruse>the>hoavd>an>a>y>incncase~i",
+  "session": "t5.2020.01.08"
+ },
+ {
+  "ref": "but>as>often>happened,>fate>dealt>out>a>different>hand~",
+  "hyp": "but>as>often>happed,>fute>deat>out>a>diffcret>hedd>i",
+  "session": "t5.2020.01.08"
+ },
+ {
+  "ref": "suspicion>was>inherent>in>the>super>rich~",
+  "hyp": "suspiciov>was>inherent>in>tha>super>richdii",
+  "session": "t5.2020.01.08"
+ },
+ {
+  "ref": "the>eye>either>functions>as>a>whole,>or>not>at>all~",
+  "hyp": "rhe>eye>eithr>funutiors>as>a>whls,>or>ratct>almai",
+  "session": "t5.2020.01.08"
+ },
+ {
+  "ref": "he'd>spent>the>last>few>days>bouncing>from>resort>to>resort~",
+  "hyp": "he'd>spert>the>test>fw>day>>bounc>ng>fron>resort>to>asortna>i",
+  "session": "t5.2020.01.08"
+ },
+ {
+  "ref": "but>now>i>thought,>he's>a>worm,>he's>squashable~",
+  "hyp": "b>t>now>i>thoug>t,>he's>a>worm,>he's>cqashbeii>axp",
+  "session": "t5.2020.01.08"
+ },
+ {
+  "ref": "it>was>found>abandoned>a>short>distance>away>with>the>engine>still>running~",
+  "hyp": "it>was>found>abendened>a>seurt>dictanree>away>with>tt>engine>stil>runring>iicii>oa>",
+  "session": "t5.2020.01.08"
+ },
+ {
+  "ref": "on>the>lower>slopes>was>a>large>herd>of>cows~",
+  "hyp": "ch>the>awsr>sapes>eas>a>tre>ard>af>cows>",
+  "session": "t5.2020.01.08"
+ },
+ {
+  "ref": "the>mother>snapped>back>at>him>and>frowned~",
+  "hyp": "the>mot>>shapied>el>at>him>cd>frowunec",
+  "session": "t5.2020.01.08"
+ },
+ {
+  "ref": "their>patient>was>still>alive>but>his>condition>was>deteriorating>visibly~",
+  "hyp": "hmhe>ip>petuert>as>stil>alivs>but>hs>ondution>wes>detevicrating>visiblyii~",
+  "session": "t5.2020.01.08"
+ },
+ {
+  "ref": "his>tone>had>developed>an>edge>to>it~",
+  "hyp": "lis>tons>had>dereoped>wn>aedg>>to>it>i>i>",
+  "session": "t5.2020.01.08"
+ },
+ {
+  "ref": "daisy>leaned>forward,>at>once>horrified>and>fascinated~",
+  "hyp": "oaisy>eancd>foruaro,>at>onae>horridicd>avd>fasclinatedv>b>",
+  "session": "t5.2020.01.08"
+ },
+ {
+  "ref": "the>tiny>cabin>offered>no>opportunity>for>retreat~",
+  "hyp": "the>tiry>>abe'r>offened>no>opiontunity>or>detreatii",
+  "session": "t5.2020.01.08"
+ },
+ {
+  "ref": "why>did>i>have>to>fall>for>a>suicidal>maniac?",
+  "hyp": "whay>did>i>have>to>fall>for>a>suicida>>maniacr>>",
+  "session": "t5.2020.01.08"
+ },
+ {
+  "ref": "the>quick>brown>fox>jumps>over>the>lazy>dog",
+  "hyp": "the>suiclk>hrow>>ax>jumps>ue>the>ezy>dog>iwawc",
+  "session": "t5.2020.01.08"
+ },
+ {
+  "ref": "imagine>all>the>people>living>life>in>peace",
+  "hyp": "imeg>ine>ch>te>reone>tiins>mife>in>neacem",
+  "session": "t5.2020.01.08"
+ },
+ {
+  "ref": "ask>not>what>your>country>can>do>for>you",
+  "hyp": "ask>rot>what>your>cowrtry>car>do>or>youn",
+  "session": "t5.2020.01.08"
+ },
+ {
+  "ref": "i>heard>my>friend>is>going>into>town>today",
+  "hyp": "i>beard>my>friend>is>suins>intotown>todaxr",
+  "session": "t5.2020.01.08"
+ },
+ {
+  "ref": "you>must>be>the>change>you>wish>to>see>in>the>world",
+  "hyp": "you>must>be>the>change>yov>wic>>to>soe>n>te>war>a?",
+  "session": "t5.2020.01.08"
+ },
+ {
+  "ref": "when>the>sunlight>strikes>raindrops>in>the>air",
+  "hyp": "wher>te>sun>iqht>strikes>raindrope>in>th>air",
+  "session": "t5.2020.01.08"
+ },
+ {
+  "ref": "i>like>when>you>sit>with>me>and>read>the>paper",
+  "hyp": "i>like>whenr>yu>sit>with>me>ano>nead>the>paperi>i",
+  "session": "t5.2020.01.08"
+ }
+]

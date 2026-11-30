@@ -106,7 +106,47 @@ def lm_weight() -> None:
     plt.close(fig)
 
 
+def stability() -> None:
+    """Greedy CER against days since the last training day, one line per variant."""
+    files = sorted((R / "stability").glob("*.csv"))
+    if not files:
+        return
+    d = pd.concat([pd.read_csv(f) for f in files])
+    style = {
+        "none": ("no adaptation", "#555555", "-"),
+        "session_norm": ("session normalisation (unlabeled)", "#2a6fdb", "-"),
+        "block_norm": ("block normalisation (unlabeled)", "#7a4fd0", "-"),
+        "day_layer_recal": ("day layer, 20 labeled sentences", "#d9622b", "--"),
+        "session_norm+day_layer_recal": ("session norm + day layer (20 labeled)", "#1b9e77", "--"),
+    }
+    fig, ax = plt.subplots(figsize=(7.5, 4))
+    for v, (label, color, ls) in style.items():
+        g = d[d["variant"] == v]
+        if g.empty:
+            continue
+        m = g.groupby("days_since_last_train_day")[["cer", "cer_lo", "cer_hi"]].mean()
+        ax.errorbar(
+            m.index,
+            m["cer"],
+            yerr=[m["cer"] - m["cer_lo"], m["cer_hi"] - m["cer"]],
+            color=color,
+            ls=ls,
+            marker="o",
+            capsize=2,
+            label=label,
+        )
+    ax.set_xlabel("days since the last training session")
+    ax.set_ylabel("greedy CER on the later day (%)")
+    ax.set_title("Cross-day stability (train on first 3 sessions)")
+    ax.grid(alpha=0.3)
+    ax.legend(frameon=False, fontsize=8)
+    fig.tight_layout()
+    fig.savefig(F / "stability.png", dpi=150)
+    plt.close(fig)
+
+
 if __name__ == "__main__":
+    stability()
     lm_weight()
     training_curves()
     per_session()
